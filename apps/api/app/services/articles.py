@@ -148,22 +148,42 @@ def _search_score(article: Article, terms: list[str]) -> int:
     return sum(3 if term in title else 2 if term in lead else 1 for term in terms)
 
 
-RELATED_LIMIT = 3
+RELATED_LIMIT = 6
+
+# Words too common in our titles to signal that two articles belong together.
+# "Pernikahan" alone appears in most of them; matching on it would link
+# everything to everything.
+_TITLE_STOPWORDS = frozenset(
+    """
+    pernikahan menikah nikah wedding pengantin panduan lengkap untuk dengan dari
+    dalam yang atau sampai setelah sebelum bagi kenapa berapa siapa bagaimana
+    begini harus tahun cara tips arti makna jadi biar agar saat masih
+    """.split()
+)
+
+
+def _title_words(article: Article) -> set[str]:
+    words = re.findall(r"[a-z]+", (article.title_id or "").casefold())
+    return {word for word in words if len(word) >= 4 and word not in _TITLE_STOPWORDS}
 
 
 def _related_articles(article: Article, pool: list[Article]) -> list[Article]:
-    """Pick the "Baca juga" set: most shared topics first, then same category.
+    """Pick the "Baca juga" set: shared topics, then shared title words, then category.
 
-    `pool` arrives newest-first and the sort is stable, so recency breaks ties.
-    Topics are compared casefolded because they are free text from the CMS. The
-    category fallback exists for the many articles whose topics nobody else
-    shares; without it their section would simply be empty.
+    A shared topic is worth three title words, so the editors' tagging still
+    decides when there is any; title words rescue the many articles whose
+    topics nobody else shares, and catch clusters ("Tionghoa", "Bali") that
+    were never tagged. `pool` arrives newest-first and the sort is stable, so
+    recency breaks ties. The category fallback keeps a section from being
+    empty when nothing matches at all.
     """
     own = {topic.casefold() for topic in (article.topic or []) if topic}
+    own_words = _title_words(article)
     others = [item for item in pool if item.id != article.id]
 
     def shared(item: Article) -> int:
-        return len(own & {topic.casefold() for topic in (item.topic or []) if topic})
+        topics = len(own & {topic.casefold() for topic in (item.topic or []) if topic})
+        return 3 * topics + len(own_words & _title_words(item))
 
     related = sorted((item for item in others if shared(item)), key=shared, reverse=True)
     related = related[:RELATED_LIMIT]

@@ -6,8 +6,9 @@
   import SocialMeta from '$lib/components/SocialMeta.svelte';
   import WhatsappCTA from '$lib/components/WhatsappCTA.svelte';
   import { page } from '$app/state';
-  import { localizeArticleBody } from '$lib/article-body';
+  import { localizeArticleBody, splitBeforeHeading } from '$lib/article-body';
   import { formatLongDate } from '$lib/dates';
+  import { articlePath } from '$lib/utils';
   import GlobeIcon from '@lucide/svelte/icons/globe';
   import { switcherHref } from '$lib/locale-href';
   import { authorPath } from '$lib/authors';
@@ -42,6 +43,14 @@
   const otherLocale = $derived<Locale>(getLocale() === 'id' ? 'en' : 'id');
   const translationHref = $derived(
     data.alternates?.[otherLocale] ? switcherHref(page.url.pathname, otherLocale, data.alternates) : null
+  );
+
+  // The strongest "Baca juga" match also goes inline, after the second section:
+  // most readers leave before the cards at the bottom. Short articles (fewer
+  // than three headings) keep their body whole.
+  const inlineRelated = $derived(article.related[0]);
+  const bodyParts = $derived(
+    inlineRelated ? splitBeforeHeading(localizeArticleBody(article.content), 3) : null
   );
 
   const authorHref = $derived.by(() => {
@@ -130,7 +139,18 @@
       <!-- The body is editor HTML, so its cross-references are the one set of
            links no sweep of the source can reach. -->
       <div class="article-body mt-8 rounded-md border border-border bg-white p-6 text-lg leading-8 text-slate-700 shadow-sm md:p-8">
-        {@html localizeArticleBody(article.content)}
+        {#if bodyParts && inlineRelated}
+          {@html bodyParts[0]}
+          <aside class="my-8 rounded-md border-l-4 border-accent bg-secondary px-5 py-4 text-base leading-7">
+            <span class="font-semibold text-accent-foreground">{m.article_also_read()}:</span>
+            <a href={inlineRelated.path || articlePath(inlineRelated.category, inlineRelated.slug)} class="font-semibold text-slate-900 underline underline-offset-4 hover:text-accent-foreground">
+              {inlineRelated.title}
+            </a>
+          </aside>
+          {@html bodyParts[1]}
+        {:else}
+          {@html localizeArticleBody(article.content)}
+        {/if}
       </div>
     </div>
 

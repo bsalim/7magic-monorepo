@@ -362,7 +362,7 @@ def test_related_articles_rank_by_shared_topics_then_fall_back_to_category() -> 
     from app.services.articles import _related_articles
 
     def article(id: int, topic: list[str], category_id: int = 1) -> SimpleNamespace:
-        return SimpleNamespace(id=id, topic=topic, category_id=category_id)
+        return SimpleNamespace(id=id, topic=topic, category_id=category_id, title_id="")
 
     current = article(1, ["sangjit", "Adat-Tionghoa"])
     pool = [
@@ -838,3 +838,49 @@ def test_public_articles_reject_unknown_locale(public_article_client: TestClient
     response = public_article_client.get("/api/v1/public/articles?locale=fr")
 
     assert response.status_code == 422
+
+
+def _related_stub(id: int, title: str, topic: list[str] | None = None, category_id: int = 1):
+    from types import SimpleNamespace
+
+    return SimpleNamespace(id=id, title_id=title, topic=topic or [], category_id=category_id)
+
+
+def test_related_articles_match_on_shared_title_words_when_topics_do_not() -> None:
+    from app.services.articles import _related_articles
+
+    current = _related_stub(1, "Angpao Pernikahan Tionghoa: Berapa Isinya")
+    pool = [
+        current,
+        _related_stub(2, "Panduan Lengkap Pernikahan di Jakarta", category_id=2),
+        _related_stub(3, "Angka Baik dan Pantangan Pernikahan Tionghoa", category_id=2),
+        _related_stub(4, "Sesuatu yang lain", category_id=1),
+    ]
+
+    # "Pernikahan" is in nearly every title, so it must not count as a link;
+    # "Tionghoa" does, and beats the same-category filler.
+    assert [item.id for item in _related_articles(current, pool)] == [3, 4]
+
+
+def test_related_articles_shared_topic_outranks_shared_title_word() -> None:
+    from app.services.articles import _related_articles
+
+    current = _related_stub(1, "Lokasi Prewedding Unik Bali", ["prewedding"])
+    pool = [
+        current,
+        _related_stub(2, "Kafe Terbaik di Bali", category_id=2),
+        _related_stub(3, "Lokasi Prewedding Unik Singapura", ["prewedding"], category_id=2),
+    ]
+
+    assert [item.id for item in _related_articles(current, pool)] == [3, 2]
+
+
+def test_related_articles_return_up_to_six() -> None:
+    from app.services.articles import _related_articles
+
+    current = _related_stub(1, "Sangjit Hokkien", ["sangjit"])
+    pool = [current] + [
+        _related_stub(i, f"Artikel {i}", ["sangjit"], category_id=2) for i in range(2, 10)
+    ]
+
+    assert len(_related_articles(current, pool)) == 6
