@@ -5,7 +5,7 @@
  */
 
 import { describe, expect, it } from 'vitest';
-import { localizeArticleBody } from '$lib/article-body';
+import { localizeArticleBody, splitBeforeHeading } from '$lib/article-body';
 import { overwriteGetLocale } from '$lib/paraglide/runtime';
 
 function asEnglish<T>(run: () => T): T {
@@ -57,5 +57,29 @@ describe('localizeArticleBody', () => {
 
   it('tolerates an empty body', () => {
     expect(localizeArticleBody('')).toBe('');
+  });
+});
+
+describe('splitBeforeHeading', () => {
+  const body = '<p>Intro</p><h2>Satu</h2><p>a</p><h2 id="dua">Dua</h2><p>b</p><h2>Tiga</h2><p>c</p>';
+
+  it('cuts just before the requested heading', () => {
+    expect(splitBeforeHeading(body, 3)).toEqual([
+      '<p>Intro</p><h2>Satu</h2><p>a</p><h2 id="dua">Dua</h2><p>b</p>',
+      '<h2>Tiga</h2><p>c</p>'
+    ]);
+  });
+
+  it('counts headings that carry attributes', () => {
+    expect(splitBeforeHeading(body, 2)?.[1].startsWith('<h2 id="dua">')).toBe(true);
+  });
+
+  it('returns null when the body has too few headings', () => {
+    expect(splitBeforeHeading(body, 4)).toBeNull();
+    expect(splitBeforeHeading('', 1)).toBeNull();
+  });
+
+  it('ignores tags that only start with h2', () => {
+    expect(splitBeforeHeading('<p>x</p><h2x>no</h2x>', 1)).toBeNull();
   });
 });

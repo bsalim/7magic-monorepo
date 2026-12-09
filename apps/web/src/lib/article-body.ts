@@ -50,3 +50,23 @@ function internalPath(target: string): string | null {
   }
   return null;
 }
+
+/**
+ * Splits article HTML just before its `nth` `<h2>`, so a "Baca juga" box can sit
+ * between sections, where readers still are -- most never reach the cards at
+ * the bottom. Returns null when the body has fewer headings: a short article
+ * gets no inline box rather than one wedged into its opening paragraph.
+ *
+ * Cutting at a heading is safe because the editor emits `<h2>` only at the top
+ * level, so both halves stay well-formed HTML.
+ */
+export function splitBeforeHeading(html: string, nth: number): [string, string] | null {
+  if (!html || nth < 1) return null;
+  const pattern = /<h2[\s>]/gi;
+  let match: RegExpExecArray | null = null;
+  for (let seen = 0; seen < nth; seen++) {
+    match = pattern.exec(html);
+    if (!match) return null;
+  }
+  return [html.slice(0, match!.index), html.slice(match!.index)];
+}
