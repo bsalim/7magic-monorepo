@@ -23,19 +23,19 @@ This page lists only weddings whose date or month has been announced by the coup
 
 ### Abe Hoed: December, date to follow
 
-Abe Hoed, the younger son of Melly Goeslaw and Anto Hoed, proposed to his fiancée, who is not a public figure, on Saturday, 26 September 2026, in Jakarta. The next day Melly Goeslaw said that the akad (marriage contract) and the reception would both be held in December, with the date to follow. As of 1 December 2026, the date and venue have not been announced. The full story is in [our article on Abe Hoed's wedding](https://7magicwedding.com/en/articles/celebrity-weddings/abe-hoed-wedding).
+Abe Hoed, the younger son of Melly Goeslaw and Anto Hoed, proposed to his fiancée, who is not a public figure, on Saturday, 26 September 2026, in Jakarta. The next day Melly Goeslaw said that the akad (marriage contract) and the reception would both be held in December, with the date to follow. As of 1 December 2026, the date and venue have not been announced. The full story is in [our article on Abe Hoed's wedding](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-abe-hoed).
 
 ### Ji Ye Eun and Vata: Saturday 12 December
 
 Ji Ye Eun is an actress and a regular cast member of *Running Man*. Vata is a dancer and choreographer, the leader of the crew We Dem Boyz, runner-up on the Mnet show *Street Man Fighter* (2022). The two know each other from the same church.
 
-They chose 12 December 2026, Vata's birthday, as their wedding date. Ji's agency, CP Entertainment, and Vata's agency, ARA, confirmed the plan on 2 September 2026. The wedding will be held in Seoul, and the venue has not been named. On the *Running Man* episode that aired on 25 October, Yoo Jae-suk confirmed he will host, and Kim Jong-kook said he will sing. We have gathered the rest of the preparations in [our article on Ji Ye Eun and Vata's wedding](https://7magicwedding.com/en/articles/celebrity-weddings/ji-ye-eun-vata-wedding).
+They chose 12 December 2026, Vata's birthday, as their wedding date. Ji's agency, CP Entertainment, and Vata's agency, ARA, confirmed the plan on 2 September 2026. The wedding will be held in Seoul, and the venue has not been named. On the *Running Man* episode that aired on 25 October, Yoo Jae-suk confirmed he will host, and Kim Jong-kook said he will sing. We have gathered the rest of the preparations in [our article on Ji Ye Eun and Vata's wedding](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-ji-ye-eun-vata).
 
 ### Ha Jung Woo and Cha Jung Won: Sunday 13 December
 
 Ha Jung Woo is the actor from *The Chaser* and the two *Along with the Gods* films. Cha Jung Won is an actress who has appeared in the dramas *She Was Pretty* and *Lawless Lawyer*. They met in 2020, and their relationship only became public in February 2026.
 
-Ha's agency, Walkhouse Company, announced on 14 October 2026 that the two would marry on 13 December in a private ceremony, and Cha's agency, Saram Entertainment, confirmed it. Korean media report that the ceremony will be at the Shilla Hotel in Seoul, and Kim Nam-gil's agency has confirmed that he will host. More in [our article on Ha Jung Woo and Cha Jung Won's wedding](https://7magicwedding.com/en/articles/celebrity-weddings/ha-jung-woo-cha-jung-won-wedding).
+Ha's agency, Walkhouse Company, announced on 14 October 2026 that the two would marry on 13 December in a private ceremony, and Cha's agency, Saram Entertainment, confirmed it. Korean media report that the ceremony will be at the Shilla Hotel in Seoul, and Kim Nam-gil's agency has confirmed that he will host. More in [our article on Ha Jung Woo and Cha Jung Won's wedding](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-ha-jung-woo-cha-jung-won).
 
 ### Seo In Young: Saturday 26 December
 
@@ -53,15 +53,15 @@ Her agency, Management AM9, announced the date of 23 January 2027 in early Septe
 
 Since this page was first published on 9 October 2026, the following weddings have taken place.
 
-- **Song Ji Ho and Kim So Ri:** married in October 2026. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/song-ji-ho-kim-so-ri-wedding).
-- **Jang Dong Yoon and Kim Seung Yoon:** Saturday, 10 October 2026, a small service with family. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/jang-dong-yoon-kim-seung-yoon-wedding).
+- **Song Ji Ho and Kim So Ri:** married in October 2026. Read [their story](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-song-ji-ho-kim-so-ri).
+- **Jang Dong Yoon and Kim Seung Yoon:** Saturday, 10 October 2026, a small service with family. Read [their story](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-jang-dong-yoon-kim-seung-yoon).
 - **Kang Kyun Sung and Yoo Ha Jin:** Friday, 30 October 2026, in Seoul.
-- **Yoon Jong Hoon and Han Eun Seo:** Sunday, 1 November 2026, in Gangnam, Seoul. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/yoon-jong-hoon-han-eun-seo-wedding).
-- **Asnawi Mangkualam and Yuriska Patricia:** Sunday, 1 November 2026. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/asnawi-mangkualam-yuriska-patricia-wedding).
+- **Yoon Jong Hoon and Han Eun Seo:** Sunday, 1 November 2026, in Gangnam, Seoul. Read [their story](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-yoon-jong-hoon-han-eun-seo).
+- **Asnawi Mangkualam and Yuriska Patricia:** Sunday, 1 November 2026. Read [their story](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-asnawi-mangkualam-yuriska-patricia).
 - **Gusti Sura, Mangkunegaran:** the Dhaup Ageng ceremonies took place in early November 2026 at Pura Mangkunegaran, Solo.
-- **Lee You Jin and Cha Gyeong Eun:** Saturday, 14 November 2026, a private ceremony in Seoul. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/lee-you-jin-cha-gyeong-eun-wedding).
+- **Lee You Jin and Cha Gyeong Eun:** Saturday, 14 November 2026, a private ceremony in Seoul. Read [their story](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-lee-you-jin-cha-gyeong-eun).
 - **Hana Malasan and Sean Gelael:** Saturday, 21 November 2026.
-- **Kwak Si Yang and Yoo Jiae:** Saturday, 28 November 2026, a private ceremony in Seoul. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/kwak-si-yang-yoo-jiae-wedding).
+- **Kwak Si Yang and Yoo Jiae:** Saturday, 28 November 2026, a private ceremony in Seoul. Read [their story](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-kwak-si-yang-yoo-jiae).
 
 ## We keep this page up to date
 
