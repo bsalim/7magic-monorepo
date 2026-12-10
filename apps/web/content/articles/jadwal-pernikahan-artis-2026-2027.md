@@ -1,85 +1,49 @@
 ---
-title_id: "Jadwal Pernikahan Artis Oktober 2026 sampai Januari 2027: Tanggal yang Sudah Resmi"
-title_en: "Celebrity Wedding Dates, October 2026 to January 2027: The Confirmed Schedule"
+title_id: "Jadwal Pernikahan Artis Desember 2026 sampai Januari 2027: Tanggal yang Sudah Resmi"
+title_en: "Celebrity Wedding Dates, December 2026 to January 2027: The Confirmed Schedule"
 slug: "jadwal-pernikahan-artis-2026-2027"
 category: "pernikahan-selebriti"
-excerpt_id: "Daftar pernikahan artis yang tanggal atau bulannya sudah diumumkan resmi, dari Song Ji Ho dan Kim So Ri di bulan Oktober sampai Baek Jin Hee pada 23 Januari 2027. Simpan halaman ini, kami memperbaruinya setiap ada kabar baru."
+excerpt_id: "Daftar pernikahan artis yang tanggal atau bulannya sudah diumumkan resmi, dari Ji Ye Eun dan Vata pada 12 Desember dan Ha Jung Woo sehari sesudahnya, sampai Baek Jin Hee pada 23 Januari 2027. Diperbarui 1 Desember 2026."
 author: "Fiona"
 date: 2026-10-09
 status: draft
 ---
 
-Sejak awal Agustus, delapan pasangan dari dunia hiburan Korea di jadwal ini sudah mengumumkan tanggal atau bulan pernikahannya. Ada yang diumumkan lewat pernyataan agensi, ada yang lewat surat tulisan tangan di Instagram, dan semua acaranya jatuh antara Oktober 2026 dan Januari 2027. Dari dalam negeri, Mangkunegaran di Solo baru saja mengumumkan jadwal pernikahan agung Gusti Sura di awal November.
+Desember 2026 dibuka dengan dua pernikahan besar dari Korea di akhir pekan yang sama: Ji Ye Eun dan Vata pada Sabtu, 12 Desember, lalu Ha Jung Woo dan Cha Jung Won keesokan harinya. Dari dalam negeri, keluarga Melly Goeslaw sudah menyebut bahwa Abe Hoed menikah bulan ini, walau tanggalnya belum diumumkan.
 
-Halaman ini hanya memuat pernikahan yang tanggal atau bulannya sudah diumumkan oleh pasangan, keluarganya, atau agensinya, dan diberitakan oleh sedikitnya dua media yang berbeda. Kabar yang masih berupa rumor tidak kami masukkan. Pasangan yang sudah lamaran tetapi belum punya tanggal resmi kami taruh di bagian terpisah di bawah. Semua jadwal kami periksa ulang pada 8 Oktober 2026.
+Halaman ini hanya memuat pernikahan yang tanggal atau bulannya sudah diumumkan oleh pasangan, keluarganya, atau agensinya, dan diberitakan oleh sedikitnya dua media yang berbeda. Kabar yang masih berupa rumor tidak kami masukkan. Semua jadwal kami periksa ulang pada 1 Desember 2026.
 
 ## Ringkasan jadwal
 
 | Tanggal | Pasangan | Tempat |
 |---|---|---|
-| Oktober 2026, tanggal belum diumumkan | Song Ji Ho dan Kim So Ri | Belum diumumkan |
-| Oktober 2026, dilaporkan Sabtu, 10 Oktober | Jang Dong Yoon dan Kim Seung Yoon | Belum diumumkan |
-| Jumat, 30 Oktober 2026 | Kang Kyun Sung dan Yoo Ha Jin | Seoul |
-| Minggu, 1 November 2026 | Yoon Jong Hoon dan Han Eun Seo | Gangnam, Seoul |
-| Selasa, 3 sampai Sabtu, 7 November 2026 | Gusti Sura | Mangkunegaran, Solo |
-| Sabtu, 14 November 2026 | Lee You Jin dan Cha Gyeong Eun | Seoul |
-| Sabtu, 28 November 2026 | Kwak Si Yang dan Yoo Jiae | Belum diumumkan |
+| Desember 2026, tanggal belum diumumkan | Abe Hoed dan calon istrinya | Belum diumumkan |
 | Sabtu, 12 Desember 2026 | Ji Ye Eun dan Vata | Seoul |
+| Minggu, 13 Desember 2026 | Ha Jung Woo dan Cha Jung Won | Seoul, dilaporkan di Hotel Shilla |
+| Sabtu, 26 Desember 2026 | Seo In Young dan calon suaminya | Sebuah gereja, belum disebutkan namanya |
 | Sabtu, 23 Januari 2027 | Baek Jin Hee dan calon suaminya | Sebuah hotel di Seoul |
 
-## Oktober 2026
-
-### Song Ji Ho dan Kim So Ri
-
-Song Ji Ho dikenal penonton drama Korea sebagai Im Geum, kakak laki-laki Im Sol (Kim Hye Yoon) di *Lovely Runner*. Kim So Ri adalah penyanyi sekaligus aktris yang debut pada 2016, dua tahun lebih tua dari Song.
-
-Keduanya mengumumkan pernikahan pada Selasa, 6 Oktober 2026, lewat agensi Song, Inyeon Entertainment, disertai foto prewedding dan surat tulisan tangan di Instagram. Di surat masing-masing, mereka menulis akan menikah Oktober ini. Tanggal dan tempatnya belum diumumkan secara resmi.
-
-### Jang Dong Yoon dan Kim Seung Yoon
-
-Jang Dong Yoon adalah aktor yang dikenal lewat drama *The Tale of Nokdu*. Pada 25 Agustus 2026, ia mengunggah surat tulisan tangan yang menyebut akan menikah bulan Oktober dengan aktris Kim Seung Yoon, orang yang sudah lama bersamanya. Upacaranya berupa ibadah Kristen sederhana yang dihadiri keluarga kedua belah pihak. Upacaranya digelar pada Sabtu, 10 Oktober 2026, seperti dilaporkan sejumlah media Korea. Pagi itu keduanya mengunggah foto pernikahan di Instagram masing-masing, walau agensinya tidak mengumumkan tanggalnya secara resmi.
-
-Ada satu hal menarik di sini. Kim Seung Yoon dan Cha Gyeong Eun, calon pengantin di jadwal 14 November di bawah, adalah kakak beradik. Jadi Jang Dong Yoon dan Lee You Jin akan menjadi biras, sama-sama menantu di keluarga yang sama.
-
-### Kang Kyun Sung dan Yoo Ha Jin: Jumat, 30 Oktober
-
-Kang Kyun Sung adalah vokalis grup NOEL, yang debut pada 2002. Calon istrinya, Yoo Ha Jin, adalah aktris yang memulai karier lewat drama MBC *One Spring Night* pada 2019. Usia mereka terpaut 14 tahun.
-
-Kang lebih dulu mengabarkan rencana ini kepada penggemarnya lewat surat tulisan tangan di Instagram pada awal Agustus, lalu agensinya, S27M Entertainment, mengonfirmasi tanggal 30 Oktober. Pernikahan akan digelar di Seoul, di tempat yang tidak diumumkan.
-
-## November 2026
-
-### Yoon Jong Hoon dan Han Eun Seo: Minggu, 1 November
-
-Yoon Jong Hoon paling dikenal sebagai Ha Yoon Cheol di *The Penthouse*. Han Eun Seo adalah aktris yang debut pada 2008, sepuluh tahun lebih muda dari Yoon. Mereka bertemu saat sama-sama bermain di drama SBS *Return* (2018), lalu berpacaran selama beberapa tahun.
-
-Agensi Yoon, YK Media Plus, mengumumkan pernikahan ini pada 7 September 2026. Acaranya akan digelar di kawasan Gangnam, Seoul, dan nama tempatnya tidak dibuka. Format acaranya belum diumumkan.
-
-### Gusti Sura, Mangkunegaran: Selasa, 3 sampai Sabtu, 7 November
-
-G.R.Aj. Ancillasura Marina Sudjiwo, yang biasa disapa Gusti Sura, adalah kakak dari K.G.P.A.A. Mangkoenagoro X (Gusti Bhre), Pengageng Mangkunegaran di Solo. Pada 8 Oktober 2026, pihak Mangkunegaran mengumumkan bahwa Dhaup Ageng, pernikahan agung Gusti Sura, akan berlangsung selama lima hari, dari 3 sampai 7 November 2026. Calon suaminya bukan dari kalangan selebriti, jadi namanya tidak kami tulis di sini.
-
-Kalau Anda tertarik dengan pernikahan adat Jawa, pemberitaan selama rangkaian Dhaup Ageng ini bisa menjadi kesempatan untuk melihat tata cara dan busana tradisi Mangkunegaran.
-
-### Lee You Jin dan Cha Gyeong Eun: Sabtu, 14 November
-
-Lee You Jin adalah aktor sekaligus sutradara, dikenal lewat *Age of Youth 2* dan *Be Melodramatic*. Cha Gyeong Eun adalah aktris dan pemain tetap *SNL Korea*. Mereka bertemu di proyek yang menjadi debut Lee sebagai sutradara, dan mulai berpacaran pada Juni 2026.
-
-Pada 6 Oktober 2026 mereka mengumumkan pernikahan, dan di hari yang sama pihak keduanya membenarkan kabar kehamilan Cha. Upacaranya akan digelar tertutup di Seoul, hanya untuk keluarga kedua belah pihak dan kerabat dekat, dan lokasinya tidak diumumkan.
-
-### Kwak Si Yang dan Yoo Jiae: Sabtu, 28 November
-
-Kwak Si Yang adalah aktor yang dikenal lewat *Oh My Ghost*. Yoo Jiae adalah anggota girl group Lovelyz yang kini juga berakting. Mereka sudah berpacaran sekitar satu tahun.
-
-Agensi Kwak, 9Ato Entertainment, mengonfirmasi tanggal 28 November 2026. Acaranya akan digelar tertutup untuk keluarga, kerabat, dan teman dekat. Lokasinya tidak diumumkan resmi.
-
 ## Desember 2026
+
+### Abe Hoed: Desember, tanggal menyusul
+
+Abe Hoed, putra bungsu Melly Goeslaw dan Anto Hoed, melamar calon istrinya, yang bukan figur publik, pada Sabtu, 26 September 2026, di Jakarta. Sehari kemudian Melly Goeslaw mengatakan bahwa akad dan resepsinya akan digelar pada bulan Desember, dengan tanggal yang menyusul. Sampai 1 Desember 2026, tanggal dan tempatnya belum diumumkan. Cerita lengkapnya ada di [artikel kami tentang pernikahan Abe Hoed](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-abe-hoed).
 
 ### Ji Ye Eun dan Vata: Sabtu, 12 Desember
 
 Ji Ye Eun adalah aktris dan anggota tetap *Running Man*. Vata adalah penari dan koreografer, pemimpin kru We Dem Boyz yang menjadi runner-up di acara Mnet *Street Man Fighter* (2022). Keduanya saling mengenal dari gereja yang sama.
 
-Mereka memilih 12 Desember 2026, hari ulang tahun Vata, sebagai tanggal pernikahan. Agensi Ji, CP Entertainment, dan agensi Vata, A-RA, mengonfirmasi rencana ini pada 2 September 2026. Pernikahannya akan digelar di Seoul, dan nama tempatnya tidak diumumkan.
+Mereka memilih 12 Desember 2026, hari ulang tahun Vata, sebagai tanggal pernikahan. Agensi Ji, CP Entertainment, dan agensi Vata, ARA, mengonfirmasi rencana ini pada 2 September 2026. Pernikahannya akan digelar di Seoul, dan nama tempatnya tidak diumumkan. Di *Running Man* yang tayang 25 Oktober, Yoo Jae-suk membenarkan bahwa ia akan menjadi pembawa acara, dan Kim Jong-kook menyatakan akan menyanyikan lagu pernikahan. Persiapan lainnya kami rangkum di [artikel tentang pernikahan Ji Ye Eun dan Vata](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-ji-ye-eun-vata).
+
+### Ha Jung Woo dan Cha Jung Won: Minggu, 13 Desember
+
+Ha Jung Woo adalah aktor *The Chaser* dan dwilogi *Along with the Gods*. Cha Jung Won adalah aktris yang tampil di drama *She Was Pretty* dan *Lawless Lawyer*. Mereka bertemu pada 2020, dan hubungan mereka baru diakui ke publik pada Februari 2026.
+
+Agensi Ha, Walkhouse Company, mengumumkan pada 14 Oktober 2026 bahwa keduanya akan menikah pada 13 Desember dalam upacara tertutup, dan agensi Cha, Saram Entertainment, membenarkannya. Media Korea melaporkan upacaranya di Hotel Shilla, Seoul, dan agensi Kim Nam-gil membenarkan bahwa Kim akan menjadi pembawa acaranya. Selengkapnya di [artikel tentang pernikahan Ha Jung Woo dan Cha Jung Won](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-ha-jung-woo-cha-jung-won).
+
+### Seo In Young: Sabtu, 26 Desember
+
+Seo In Young adalah penyanyi yang dikenal sebagai anggota girl group Jewelry. Pada 4 November 2026, lewat kanal YouTube-nya sendiri, ia mengumumkan bahwa ia akan menikah pada 26 Desember. Calon suaminya bukan dari kalangan selebriti, jadi namanya tidak kami tulis di sini. Menurut media Korea, upacaranya akan digelar secara sederhana di sebuah gereja, tanpa lagu pernikahan dan tanpa dekorasi bunga. Ini pernikahan keduanya.
 
 ## Januari 2027
 
@@ -89,21 +53,27 @@ Baek Jin Hee dikenal lewat sitkom *High Kick: Revenge of the Short Legged* dan d
 
 Agensinya, Management AM9, mengumumkan tanggal 23 Januari 2027 pada awal September. Pernikahannya akan digelar tertutup di sebuah hotel di Seoul. Setelah menikah, Baek akan membagi waktunya antara Korea dan Kanada, dan tetap berakting.
 
-## Sudah lamaran, belum ada tanggal resmi
+## Sudah berlangsung
 
-Pasangan di bawah ini sudah lamaran dan diberitakan akan menikah, tetapi hari pernikahannya belum diumumkan. Kami menulisnya sebagaimana diberitakan, dan akan memindahkannya ke jadwal di atas begitu tanggalnya resmi.
+Sejak halaman ini pertama kali terbit pada 9 Oktober 2026, pernikahan-pernikahan berikut sudah berlangsung.
 
-- **Abe Hoed dan calon istrinya:** putra Melly Goeslaw dan Anto Hoed ini melamar calon istrinya, yang bukan figur publik, pada Sabtu, 26 September 2026. Melly Goeslaw mengatakan akad dan resepsinya akan digelar pada bulan Desember, dengan tanggal yang menyusul.
-- **Asnawi Mangkualam dan Yuriska Patricia:** pemain Timnas Indonesia ini menggelar lamaran di Bandung pada Juni 2026. Pasangan ini sudah merilis dua set foto prewedding, satu bernuansa adat Makassar dan satu bertema vintage. Media melaporkan tanggal pernikahan mereka belum diumumkan.
-- **Gege Elisa dan calon suaminya:** aktris ini dilamar di Paris, kabar yang ia umumkan pada Maret 2026. Calon suaminya bukan figur publik. Pada awal Oktober, ia mengunggah foto prewedding dengan keterangan yang menyebut momen sebelum mengucap "i do". Media melaporkan tanggal dan tempat pernikahannya belum diumumkan.
+- **Song Ji Ho dan Kim So Ri:** menikah pada Oktober 2026. Baca [kisah mereka](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-song-ji-ho-kim-so-ri).
+- **Jang Dong Yoon dan Kim Seung Yoon:** Sabtu, 10 Oktober 2026, ibadah sederhana bersama keluarga. Baca [kisah mereka](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-jang-dong-yoon-kim-seung-yoon).
+- **Kang Kyun Sung dan Yoo Ha Jin:** Jumat, 30 Oktober 2026, di Seoul.
+- **Yoon Jong Hoon dan Han Eun Seo:** Minggu, 1 November 2026, di Gangnam, Seoul. Baca [kisah mereka](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-yoon-jong-hoon-han-eun-seo).
+- **Asnawi Mangkualam dan Yuriska Patricia:** Minggu, 1 November 2026. Baca [kisah mereka](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-asnawi-mangkualam-yuriska-patricia).
+- **Gusti Sura, Mangkunegaran:** rangkaian Dhaup Ageng berlangsung pada awal November 2026 di Pura Mangkunegaran, Solo.
+- **Lee You Jin dan Cha Gyeong Eun:** Sabtu, 14 November 2026, upacara tertutup di Seoul. Baca [kisah mereka](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-lee-you-jin-cha-gyeong-eun).
+- **Hana Malasan dan Sean Gelael:** Sabtu, 21 November 2026.
+- **Kwak Si Yang dan Yoo Jiae:** Sabtu, 28 November 2026, upacara tertutup di Seoul. Baca [kisah mereka](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-kwak-si-yang-yoo-jiae).
 
 ## Halaman ini terus kami perbarui
 
-Jadwal pernikahan bisa bergeser, dan tanggal yang belum diumumkan bisa muncul kapan saja. Setiap kali ada pernikahan yang berlangsung, ada jadwal yang berubah, atau ada pasangan baru yang mengumumkan tanggalnya, kami memperbarui halaman ini setelah kabarnya dikonfirmasi dua media. Pernikahan yang sudah berlangsung akan kami tandai, dan untuk sebagian pasangan kami menulis artikel tersendiri tentang detail hari H-nya.
+Jadwal pernikahan bisa bergeser, dan tanggal yang belum diumumkan bisa muncul kapan saja. Setiap kali ada pernikahan yang berlangsung, ada jadwal yang berubah, atau ada pasangan baru yang mengumumkan tanggalnya, kami memperbarui halaman ini setelah kabarnya dikonfirmasi dua media. Pernikahan yang sudah berlangsung kami pindahkan ke bagian di atas, dan untuk sebagian pasangan kami menulis artikel tersendiri tentang detail hari H-nya.
 
 ## Kalau Anda juga menikah di bulan-bulan ini
 
-Empat pernikahan artis Korea di jadwal ini jatuh pada hari Sabtu. Kalau Anda juga mengincar hari Sabtu di bulan November atau Desember, tanyakan ketersediaannya ke venue sedini mungkin dan siapkan satu tanggal cadangan. Hari Jumat atau Minggu, seperti pilihan Kang Kyun Sung dan Yoon Jong Hoon, bisa menjadi alternatif. Daftar [12 pertanyaan sebelum tanda tangan kontrak venue](https://7magicwedding.com/artikel/wedding-venue/12-pertanyaan-sebelum-tanda-tangan-venue-pernikahan) bisa membantu Anda saat survei.
+Tiga dari pernikahan di jadwal ini jatuh pada hari Sabtu, dan satu pada hari Minggu. Kalau Anda juga mengincar akhir pekan di bulan Desember atau Januari, tanyakan ketersediaannya ke venue sedini mungkin dan siapkan satu tanggal cadangan. Daftar [12 pertanyaan sebelum tanda tangan kontrak venue](https://7magicwedding.com/artikel/wedding-venue/12-pertanyaan-sebelum-tanda-tangan-venue-pernikahan) bisa membantu Anda saat survei.
 
 Perhatikan juga cuaca. BMKG memperkirakan musim hujan 2026/2027 mulai di banyak wilayah pada November dan Desember 2026, dengan puncak yang tersebar dari Desember 2026 sampai Februari 2027. Kalau Anda memilih venue taman atau tepi pantai, minta rencana cadangan untuk hujan, misalnya tenda atau ruang dalam, dan pastikan rencana itu tertulis di kontrak.
 
@@ -149,10 +119,22 @@ Artikel ini disusun dengan bantuan sumber-sumber berikut. Terima kasih kepada pa
 - [Grid: Putra Melly Goeslaw Resmi Melamar, Sang Musisi Ungkap Rencana Nikah Abe Hoed](https://www.grid.id/read/044416301/selamat-putra-melly-goeslaw-resmi-melamar-putri-bambang-soesatyo-sang-musisi-spill-rencana-nikah-abe-hoed)
 - [Liputan6: Asnawi Mangkualam dan Yuriska Patricia Tampil Elegan Vintage di Prewedding Terbaru](https://www.liputan6.com/showbiz/read/8305416/asnawi-mangkualam-dan-yuriska-patricia-tampil-elegan-vintage-di-prewedding-terbaru)
 - [Wolipop: Gaya Prewedding Terbaru Asnawi dan Yuriska Patricia Bertema Vintage yang Glamour](https://wolipop.detik.com/foto-wedding/d-8692130/gaya-prewedding-terbaru-asnawi-yuriska-patricia-bertema-vintage-yang-glamour)
-- [Liputan6: Prewedding Gege Elisa di Taman Eropa, Anggun Bergaun Putih](https://www.liputan6.com/showbiz/read/8304609/prewedding-gege-elisa-di-taman-eropa-anggun-bergaun-putih)
-- [detikHOT: Gege Elisa OTW Nikah, Calon Suaminya Bikin Penasaran](https://hot.detik.com/celeb/d-8690918/gege-elisa-otw-nikah-calon-suaminya-bikin-penasaran)
-- [detikHOT: Kabar Bahagia dari Gege Elisa](https://hot.detik.com/celeb/d-8410804/kabar-bahagia-dari-gege-elisa)
 - [Sekretariat Negara: Inilah SKB 3 Menteri Libur Nasional dan Cuti Bersama 2026](https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026)
 - [Good News From Indonesia: Daftar Cuti Bersama dan Hari Libur Nasional 2026](https://www.goodnewsfromindonesia.id/2025/11/17/daftar-cuti-bersama-dan-hari-libur-nasional-2026-skb-3-menteri)
 - [CNBC Indonesia: BMKG Ungkap Awal dan Puncak Musim Hujan di RI](https://cnbcindonesia.com/tech/20260925201019-37-771072/bmkg-ungkap-awal-dan-puncak-musim-hujan-di-ri)
 - [Katadata: Musim Hujan Lebih Pendek, BMKG Peringatkan Lonjakan Curah Hujan](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6ab27d1a994bf/musim-hujan-lebih-pendek-bmkg-peringatkan-lonjakan-curah-hujan)
+- [Herald Business: Ha Jung Woo Menikahi Cha Jung Won pada 13 Desember (bahasa Korea)](https://biz.heraldcorp.com/article/10902772)
+- [CNN Indonesia: Ha Jung-woo dan Cha Jung-won Akan Menikah 13 Desember](https://www.cnnindonesia.com/hiburan/20261014151331-234-1415258/ha-jung-wooo-dan-cha-jung-won-akan-menikah-13-desember)
+- [Herald Business: Kim Nam-gil Menjadi Pembawa Acara Pernikahan Ha Jung Woo dan Cha Jung Won (bahasa Korea)](https://biz.heraldcorp.com/article/10948806)
+- [My Daily: Ji Ye Eun dan Vata, Ha Jung Woo dan Cha Jung Won, Menikah Berurutan di Bulan Desember (bahasa Korea)](https://www.mydaily.co.kr/page/view/2026112618580771849)
+- [Tenasia: Yoo Jae-suk Pembawa Acara dan Kim Jong-kook Menyanyi di Pernikahan Ji Ye Eun (bahasa Korea)](https://www.tenasia.co.kr/article/2026102537144)
+- [My Daily: Seo In Young Menikah 26 Desember, Pernikahan Kecil di Gereja (bahasa Korea)](https://www.mydaily.co.kr/page/view/2026110421145852624)
+- [Segye Ilbo: Seo In Young Umumkan Tanggal Pernikahannya, 26 Desember di Gereja (bahasa Korea)](https://www.segye.com/newsView/20261105502748)
+- [Star News: Kwak Si Yang dan Yoo Jiae Menikah Hari Ini (bahasa Inggris)](https://www.starnewskorea.com/en/star/2026/11/28/2026112809401438118)
+- [Wikitree: Lee You Jin dan Cha Gyeong Eun Menikah Hari Ini (bahasa Korea)](https://www.wikitree.co.kr/articles/1174543)
+- [Wikitree: Yoon Jong Hoon dan Han Eun Seo Menikah Hari Ini (bahasa Korea)](https://www.wikitree.co.kr/articles/1170808)
+- [Ilgan Sports: Kang Kyun Sung Membagikan Foto di Balik Layar Pernikahannya (bahasa Korea)](https://isplus.com/article/view/isp202611170259)
+- [iNews: Sah, Asnawi Mangkualam Bahar dan Yuriska Patricia Resmi Menikah](https://www.rctiplus.com/news/detail/inews/5507167/sah--asnawi-mangkualam-bahar-dan-yuriska-patricia-resmi-menikah)
+- [detikHOT: Sean Gelael Nikahi Hana Malasan](https://hot.detik.com/celeb/d-8763278/sean-gelael-nikahi-hana-malasan-mahar-emas-50-gram-dan-uang-tunai)
+- [Wolipop: Sean Gelael dan Hana Malasan Resmi Menikah](https://wolipop.detik.com/entertainment-news/d-8763386/sean-gelael-dan-hana-malasan-resmi-menikah-ini-perjalanan-cintanya)
+- [Katadata: Usai Pemberkatan, Gusti Sura Gelar Resepsi di Pura Mangkunegaran](https://katadata.co.id/berita/nasional/6aeddcc40ceaa/usai-pemberkatan-gusti-sura-dan-adimas-gelar-resepsi-di-pura-mangkunegaran)

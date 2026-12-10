@@ -1,105 +1,75 @@
 ---
 slug: "jadwal-pernikahan-artis-2026-2027"
 slug_en: "celebrity-wedding-dates-2026-2027"
-title_en: "Celebrity Wedding Dates, October 2026 to January 2027: The Confirmed Schedule"
-excerpt_en: "Celebrity weddings whose date or month has been officially announced, from Song Ji Ho and Kim So Ri in October to Baek Jin Hee on 23 January 2027. Bookmark this page: we update it whenever there is news."
+title_en: "Celebrity Wedding Dates, December 2026 to January 2027: The Confirmed Schedule"
+excerpt_en: "Celebrity weddings whose date or month has been officially announced, from Ji Ye Eun and Vata on 12 December and Ha Jung Woo the day after, to Baek Jin Hee on 23 January 2027. Updated 1 December 2026."
 ---
 
-Since early August, the eight couples from the Korean entertainment world on this schedule have announced the date or month of their wedding. Some arrived as agency statements, others as handwritten letters on Instagram, and every one of the weddings falls between October 2026 and January 2027. Closer to home, Mangkunegaran in Solo has just announced the schedule for Gusti Sura's royal wedding in early November.
+December 2026 opens with two big Korean weddings on the same weekend: Ji Ye Eun and Vata on Saturday, 12 December, then Ha Jung Woo and Cha Jung Won the next day. Closer to home, Melly Goeslaw's family has said that Abe Hoed marries this month, although the date has not been announced.
 
-This page lists only weddings whose date or month has been announced by the couple, their family or their agency, and reported by at least two different outlets. Rumours stay out. Couples who are engaged but have no official date yet are listed separately further down. We re-checked every entry on 8 October 2026.
+This page lists only weddings whose date or month has been announced by the couple, their family or their agency, and reported by at least two different outlets. Rumours stay out. We re-checked every entry on 1 December 2026.
 
 ## The schedule at a glance
 
 | Date | Couple | Place |
 |---|---|---|
-| October 2026, day not announced | Song Ji Ho and Kim So Ri | Not announced |
-| October 2026, reported as Saturday 10 October | Jang Dong Yoon and Kim Seung Yoon | Not announced |
-| Friday 30 October 2026 | Kang Kyun Sung and Yoo Ha Jin | Seoul |
-| Sunday 1 November 2026 | Yoon Jong Hoon and Han Eun Seo | Gangnam, Seoul |
-| Tuesday 3 to Saturday 7 November 2026 | Gusti Sura | Mangkunegaran, Solo |
-| Saturday 14 November 2026 | Lee You Jin and Cha Gyeong Eun | Seoul |
-| Saturday 28 November 2026 | Kwak Si Yang and Yoo Jiae | Not announced |
-| Saturday 12 December 2026 | Ji Ye Eun and Vata | Seoul |
-| Saturday 23 January 2027 | Baek Jin Hee and her fiancé | A hotel in Seoul |
-
-## October 2026
-
-### Song Ji Ho and Kim So Ri
-
-K-drama viewers know Song Ji Ho as Im Geum, older brother of Im Sol (Kim Hye Yoon) in *Lovely Runner*. Kim So Ri is a singer and actress who debuted in 2016, and she is two years older than Song.
-
-The couple announced their wedding on Tuesday 6 October 2026 through Song's agency, Inyeon Entertainment, along with pre-wedding photos and handwritten letters on Instagram. In their letters, both wrote that they would marry this October. The day and the venue have not been officially announced.
-
-### Jang Dong Yoon and Kim Seung Yoon
-
-Jang Dong Yoon is an actor best known for the drama *The Tale of Nokdu*. On 25 August 2026 he posted a handwritten letter saying he would marry actress Kim Seung Yoon, someone he had been with for a long time, in October. The ceremony will be a simple Christian service attended by both families. The ceremony took place on Saturday, 10 October 2026, as several Korean outlets reported. That morning both of them posted wedding photos on their own Instagram accounts, although the agency never announced the date officially.
-
-There is an interesting link here. Kim Seung Yoon and Cha Gyeong Eun, the bride on the 14 November date below, are sisters. That makes Jang Dong Yoon and Lee You Jin future co-brothers-in-law, both married into the same family.
-
-### Kang Kyun Sung and Yoo Ha Jin: Friday 30 October
-
-Kang Kyun Sung is a vocalist of the group NOEL, which debuted in 2002. His bride, Yoo Ha Jin, is an actress who started out in the MBC drama *One Spring Night* in 2019. There are 14 years between them.
-
-Kang told his fans first, with a handwritten letter on Instagram in early August, and his agency, S27M Entertainment, then confirmed the date of 30 October. The wedding will be held in Seoul, at a venue that has not been made public.
-
-## November 2026
-
-### Yoon Jong Hoon and Han Eun Seo: Sunday 1 November
-
-Yoon Jong Hoon is best known as Ha Yoon Cheol in *The Penthouse*. Han Eun Seo is an actress who debuted in 2008, and she is ten years younger than Yoon. They met while working together on the SBS drama *Return* (2018) and dated for several years.
-
-Yoon's agency, YK Media Plus, announced the wedding on 7 September 2026. It will take place in Gangnam, Seoul, at a venue that has not been named. The format has not been announced.
-
-### Gusti Sura, Mangkunegaran: Tuesday 3 to Saturday 7 November
-
-G.R.Aj. Ancillasura Marina Sudjiwo, known as Gusti Sura, is the older sister of K.G.P.A.A. Mangkoenagoro X (Gusti Bhre), head of the Mangkunegaran royal house in Solo. On 8 October 2026, Mangkunegaran announced that the Dhaup Ageng, Gusti Sura's royal wedding, will run over five days, from 3 to 7 November 2026. Her fiancé does not come from the celebrity world, so we do not name him here.
-
-If you are interested in Javanese weddings, coverage of this Dhaup Ageng is a chance to see the rites and attire of the Mangkunegaran tradition.
-
-### Lee You Jin and Cha Gyeong Eun: Saturday 14 November
-
-Lee You Jin is an actor and director, known for *Age of Youth 2* and *Be Melodramatic*. Cha Gyeong Eun is an actress and a regular cast member of *SNL Korea*. They met on the project that was Lee's directing debut, and started dating in June 2026.
-
-On 6 October 2026 they announced the wedding, and on the same day both sides confirmed that Cha is pregnant. The ceremony will be private, held in Seoul for both families and close friends only, at an undisclosed location.
-
-### Kwak Si Yang and Yoo Jiae: Saturday 28 November
-
-Kwak Si Yang is an actor known for *Oh My Ghost*. Yoo Jiae is a member of the girl group Lovelyz who now also acts. They have been together for about a year.
-
-Kwak's agency, 9Ato Entertainment, confirmed the date of 28 November 2026. The wedding will be private, for family, relatives and close friends. The venue has not been officially announced.
+| December 2026, date not yet announced | Abe Hoed and his fiancée | Not yet announced |
+| Saturday, 12 December 2026 | Ji Ye Eun and Vata | Seoul |
+| Sunday, 13 December 2026 | Ha Jung Woo and Cha Jung Won | Seoul, reportedly the Shilla Hotel |
+| Saturday, 26 December 2026 | Seo In Young and her fiancé | A church, not yet named |
+| Saturday, 23 January 2027 | Baek Jin Hee and her fiancé | A hotel in Seoul |
 
 ## December 2026
 
+### Abe Hoed: December, date to follow
+
+Abe Hoed, the younger son of Melly Goeslaw and Anto Hoed, proposed to his fiancée, who is not a public figure, on Saturday, 26 September 2026, in Jakarta. The next day Melly Goeslaw said that the akad (marriage contract) and the reception would both be held in December, with the date to follow. As of 1 December 2026, the date and venue have not been announced. The full story is in [our article on Abe Hoed's wedding](https://7magicwedding.com/en/articles/celebrity-weddings/abe-hoed-wedding).
+
 ### Ji Ye Eun and Vata: Saturday 12 December
 
-Ji Ye Eun is an actress and a regular on *Running Man*. Vata is a dancer and choreographer who leads the crew We Dem Boyz, runner-up on the Mnet show *Street Man Fighter* (2022). The two know each other from the same church.
+Ji Ye Eun is an actress and a regular cast member of *Running Man*. Vata is a dancer and choreographer, the leader of the crew We Dem Boyz, runner-up on the Mnet show *Street Man Fighter* (2022). The two know each other from the same church.
 
-They chose 12 December 2026, Vata's birthday, as their wedding date. Ji's agency, CP Entertainment, and Vata's agency, A-RA, confirmed the plan on 2 September 2026. The wedding will be held in Seoul, at a venue that has not been named.
+They chose 12 December 2026, Vata's birthday, as their wedding date. Ji's agency, CP Entertainment, and Vata's agency, ARA, confirmed the plan on 2 September 2026. The wedding will be held in Seoul, and the venue has not been named. On the *Running Man* episode that aired on 25 October, Yoo Jae-suk confirmed he will host, and Kim Jong-kook said he will sing. We have gathered the rest of the preparations in [our article on Ji Ye Eun and Vata's wedding](https://7magicwedding.com/en/articles/celebrity-weddings/ji-ye-eun-vata-wedding).
+
+### Ha Jung Woo and Cha Jung Won: Sunday 13 December
+
+Ha Jung Woo is the actor from *The Chaser* and the two *Along with the Gods* films. Cha Jung Won is an actress who has appeared in the dramas *She Was Pretty* and *Lawless Lawyer*. They met in 2020, and their relationship only became public in February 2026.
+
+Ha's agency, Walkhouse Company, announced on 14 October 2026 that the two would marry on 13 December in a private ceremony, and Cha's agency, Saram Entertainment, confirmed it. Korean media report that the ceremony will be at the Shilla Hotel in Seoul, and Kim Nam-gil's agency has confirmed that he will host. More in [our article on Ha Jung Woo and Cha Jung Won's wedding](https://7magicwedding.com/en/articles/celebrity-weddings/ha-jung-woo-cha-jung-won-wedding).
+
+### Seo In Young: Saturday 26 December
+
+Seo In Young is a singer known as a member of the girl group Jewelry. On 4 November 2026, on her own YouTube channel, she announced that she will marry on 26 December. Her fiancé is not a celebrity, so we are not naming him here. According to the Korean press, the ceremony will be a simple one in a church, with no wedding song and no floral decoration. It is her second marriage.
 
 ## January 2027
 
 ### Baek Jin Hee: Saturday 23 January 2027
 
-Baek Jin Hee is known for the sitcom *High Kick: Revenge of the Short Legged* and the drama *Empress Ki*. Her fiancé is not a celebrity; he is an office worker who lives in Canada. They met while Baek was on a language course in Canada and then kept up a long-distance relationship.
+Baek Jin Hee is known for the sitcom *High Kick: Revenge of the Short Legged* and the drama *Empress Ki*. Her fiancé is not a celebrity: he is an office worker who lives in Canada. They met when Baek was studying languages in Canada, and then kept up a long-distance relationship.
 
-Her agency, Management AM9, announced the date of 23 January 2027 in early September. The wedding will be private, at a hotel in Seoul. After the wedding, Baek will divide her time between Korea and Canada and keep acting.
+Her agency, Management AM9, announced the date of 23 January 2027 in early September. The wedding will be held privately at a hotel in Seoul. After the wedding, Baek will split her time between Korea and Canada, and will keep acting.
 
-## Engaged, no official date yet
+## Already held
 
-The couples below are engaged and reported to be marrying, but their wedding day has not been announced. We describe them as reported, and will move them into the schedule above once a date is official.
+Since this page was first published on 9 October 2026, the following weddings have taken place.
 
-- **Abe Hoed and his fiancée:** the son of Melly Goeslaw and Anto Hoed proposed to his fiancée, who is not a public figure, on Saturday 26 September 2026. Melly Goeslaw said the akad and the reception will be held in December, with the date to follow.
-- **Asnawi Mangkualam and Yuriska Patricia:** the Indonesia national-team footballer held his lamaran in Bandung in June 2026. The couple have released two sets of pre-wedding photos, one in Makassar adat dress and one with a vintage theme. Outlets report that their wedding date has not been announced.
-- **Gege Elisa and her fiancé:** the actress was proposed to in Paris, news she shared in March 2026. Her fiancé is not a public figure. In early October she posted pre-wedding photos with a caption about the moment before saying "I do". Media report that the date and venue of the wedding have not been announced.
+- **Song Ji Ho and Kim So Ri:** married in October 2026. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/song-ji-ho-kim-so-ri-wedding).
+- **Jang Dong Yoon and Kim Seung Yoon:** Saturday, 10 October 2026, a small service with family. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/jang-dong-yoon-kim-seung-yoon-wedding).
+- **Kang Kyun Sung and Yoo Ha Jin:** Friday, 30 October 2026, in Seoul.
+- **Yoon Jong Hoon and Han Eun Seo:** Sunday, 1 November 2026, in Gangnam, Seoul. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/yoon-jong-hoon-han-eun-seo-wedding).
+- **Asnawi Mangkualam and Yuriska Patricia:** Sunday, 1 November 2026. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/asnawi-mangkualam-yuriska-patricia-wedding).
+- **Gusti Sura, Mangkunegaran:** the Dhaup Ageng ceremonies took place in early November 2026 at Pura Mangkunegaran, Solo.
+- **Lee You Jin and Cha Gyeong Eun:** Saturday, 14 November 2026, a private ceremony in Seoul. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/lee-you-jin-cha-gyeong-eun-wedding).
+- **Hana Malasan and Sean Gelael:** Saturday, 21 November 2026.
+- **Kwak Si Yang and Yoo Jiae:** Saturday, 28 November 2026, a private ceremony in Seoul. Read [their story](https://7magicwedding.com/en/articles/celebrity-weddings/kwak-si-yang-yoo-jiae-wedding).
 
 ## We keep this page up to date
 
-Wedding plans can shift, and an unannounced date can appear at any time. Whenever a wedding takes place, a date changes, or a new couple announces their day, we update this page once two outlets have confirmed the news. Weddings that have taken place will be marked, and for some couples we write a separate article on the details of the day.
+Wedding plans can shift, and an unannounced date can appear at any time. Whenever a wedding takes place, a date changes, or a new couple announces their day, we update this page once two outlets have confirmed the news. Weddings that have taken place move to the section above, and for some couples we write a separate article on the details of the day.
 
 ## If you are marrying in these months too
 
-Four of the Korean weddings on this schedule fall on a Saturday. If you are also aiming for a Saturday in November or December, ask your venue about availability as early as you can and keep one backup date in mind. A Friday or a Sunday, as Kang Kyun Sung and Yoon Jong Hoon chose, can work as an alternative. Our list of [12 questions to ask before signing a venue contract](https://7magicwedding.com/artikel/wedding-venue/12-pertanyaan-sebelum-tanda-tangan-venue-pernikahan) can help when you visit venues.
+Three of the weddings on this schedule fall on a Saturday, and one on a Sunday. If you are also aiming for a weekend in December or January, ask your venue about availability as early as you can and keep one backup date in mind. Our list of [12 questions to ask before signing a venue contract](https://7magicwedding.com/artikel/wedding-venue/12-pertanyaan-sebelum-tanda-tangan-venue-pernikahan) can help when you visit venues.
 
 Keep an eye on the weather as well. BMKG, Indonesia's meteorology agency, expects the 2026/2027 rainy season to start in many regions in November and December 2026, with peaks spread from December 2026 to February 2027. If you choose a garden or beachfront venue, ask for a rain plan, such as a tent or an indoor space, and make sure it is written into the contract.
 
@@ -145,10 +115,22 @@ This article was put together with the help of the sources below. Our thanks to 
 - [Grid: Melly Goeslaw's Son Makes His Proposal Official, and She Shares Abe Hoed's Wedding Plans](https://www.grid.id/read/044416301/selamat-putra-melly-goeslaw-resmi-melamar-putri-bambang-soesatyo-sang-musisi-spill-rencana-nikah-abe-hoed)
 - [Liputan6: Asnawi Mangkualam and Yuriska Patricia Go Vintage in Their Latest Pre-Wedding Shoot](https://www.liputan6.com/showbiz/read/8305416/asnawi-mangkualam-dan-yuriska-patricia-tampil-elegan-vintage-di-prewedding-terbaru)
 - [Wolipop: Asnawi and Yuriska Patricia's Latest Pre-Wedding Look, a Glamorous Vintage Theme](https://wolipop.detik.com/foto-wedding/d-8692130/gaya-prewedding-terbaru-asnawi-yuriska-patricia-bertema-vintage-yang-glamour)
-- [Liputan6: Gege Elisa's Pre-Wedding in a European Garden, Graceful in a White Gown](https://www.liputan6.com/showbiz/read/8304609/prewedding-gege-elisa-di-taman-eropa-anggun-bergaun-putih)
-- [detikHOT: Gege Elisa Is on Her Way to the Altar, and Her Fiancé Has People Curious](https://hot.detik.com/celeb/d-8690918/gege-elisa-otw-nikah-calon-suaminya-bikin-penasaran)
-- [detikHOT: Happy News from Gege Elisa](https://hot.detik.com/celeb/d-8410804/kabar-bahagia-dari-gege-elisa)
 - [State Secretariat: The Joint Ministerial Decree on 2026 National Holidays and Collective Leave](https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026)
 - [Good News From Indonesia: 2026 Collective Leave and National Holidays](https://www.goodnewsfromindonesia.id/2025/11/17/daftar-cuti-bersama-dan-hari-libur-nasional-2026-skb-3-menteri)
 - [CNBC Indonesia: BMKG on the Start and Peak of the Rainy Season in Indonesia](https://cnbcindonesia.com/tech/20260925201019-37-771072/bmkg-ungkap-awal-dan-puncak-musim-hujan-di-ri)
 - [Katadata: A Shorter Rainy Season, BMKG Warns of Rainfall Spikes](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6ab27d1a994bf/musim-hujan-lebih-pendek-bmkg-peringatkan-lonjakan-curah-hujan)
+- [Herald Business: Ha Jung Woo Marries Cha Jung Won on 13 December (in Korean)](https://biz.heraldcorp.com/article/10902772)
+- [CNN Indonesia: Ha Jung-woo and Cha Jung-won to Marry on 13 December (in Indonesian)](https://www.cnnindonesia.com/hiburan/20261014151331-234-1415258/ha-jung-wooo-dan-cha-jung-won-akan-menikah-13-desember)
+- [Herald Business: Kim Nam-gil to Host Ha Jung Woo and Cha Jung Won's Wedding (in Korean)](https://biz.heraldcorp.com/article/10948806)
+- [My Daily: Ji Ye Eun and Vata, Ha Jung Woo and Cha Jung Won, Back-to-Back December Weddings (in Korean)](https://www.mydaily.co.kr/page/view/2026112618580771849)
+- [Tenasia: Yoo Jae-suk to Host and Kim Jong-kook to Sing at Ji Ye Eun's Wedding (in Korean)](https://www.tenasia.co.kr/article/2026102537144)
+- [My Daily: Seo In Young to Marry on 26 December, a Small Church Wedding (in Korean)](https://www.mydaily.co.kr/page/view/2026110421145852624)
+- [Segye Ilbo: Seo In Young Announces Her Wedding Date, 26 December in a Church (in Korean)](https://www.segye.com/newsView/20261105502748)
+- [Star News: Kwak Si-yang and Yoo Ji-ae Get Married Today](https://www.starnewskorea.com/en/star/2026/11/28/2026112809401438118)
+- [Wikitree: Lee You Jin and Cha Gyeong Eun Marry Today (in Korean)](https://www.wikitree.co.kr/articles/1174543)
+- [Wikitree: Yoon Jong Hoon and Han Eun Seo Marry Today (in Korean)](https://www.wikitree.co.kr/articles/1170808)
+- [Ilgan Sports: Kang Kyun Sung Shares Behind-the-Scenes Wedding Photos (in Korean)](https://isplus.com/article/view/isp202611170259)
+- [iNews: Asnawi Mangkualam Bahar and Yuriska Patricia Are Officially Married (in Indonesian)](https://www.rctiplus.com/news/detail/inews/5507167/sah--asnawi-mangkualam-bahar-dan-yuriska-patricia-resmi-menikah)
+- [detikHOT: Sean Gelael Marries Hana Malasan (in Indonesian)](https://hot.detik.com/celeb/d-8763278/sean-gelael-nikahi-hana-malasan-mahar-emas-50-gram-dan-uang-tunai)
+- [Wolipop: Sean Gelael and Hana Malasan Are Officially Married (in Indonesian)](https://wolipop.detik.com/entertainment-news/d-8763386/sean-gelael-dan-hana-malasan-resmi-menikah-ini-perjalanan-cintanya)
+- [Katadata: After the Blessing, Gusti Sura Holds Her Reception at Pura Mangkunegaran (in Indonesian)](https://katadata.co.id/berita/nasional/6aeddcc40ceaa/usai-pemberkatan-gusti-sura-dan-adimas-gelar-resepsi-di-pura-mangkunegaran)

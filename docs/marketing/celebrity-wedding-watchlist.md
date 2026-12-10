@@ -66,6 +66,60 @@ a verified fact for the article.
 
 ---
 
+## Update 1 Dec 2026
+
+Searched 2026-12-01 (Korean, Indonesian and English queries) for every December item on this list, for
+couples that have since married, and for December weddings the list missed. Same confidence rules as below.
+Dates day-of-week checked with Python `datetime`. Briefs: `apps/web/content/drafts/briefs/`.
+
+### December 2026, confirmed or reported
+
+| Date | Couple | Status on 1 Dec | Confidence | Sources |
+|---|---|---|---|---|
+| **Sat 12 Dec** | **Ji Ye-eun & Vata** | Unchanged: Seoul, "서울 모처", venue never named. New run-up facts: Yoo Jae-suk will host and Kim Jong-kook will sing (Running Man, Sun 25 Oct, and the invitation video, Mon 2 Nov); We Dem Boyz will perform a dance (Running Man, 25 Oct); invitation illustrated by a friend (2 Nov); wedding photos taken (Running Man, Sun 29 Nov). Kim Won-hoon as part-2 host is single-source, not printed. | **CONFIRMED** (date, city) | Tenasia, 2026-10-25: https://www.tenasia.co.kr/article/2026102537144 · Mediafine, 2026-10-26: https://www.mediafine.co.kr/news/articleView.html?idxno=93674 · MyDaily, 2026-11-02: https://www.mydaily.co.kr/page/view/2026110220542681807 · MK Sports, 2026-11-02: https://www.mksports.co.kr/news/entertain/12193988 · Topstar, 2026-11-02: https://www.topstarnews.net/news/articleView.html?idxno=16266534 · Tenasia, 2026-11-29: https://www.tenasia.co.kr/article/2026112966734 · MyDaily, 2026-11-28: https://www.mydaily.co.kr/page/view/2026112618580771849 |
+| **Sun 13 Dec** | **Ha Jung-woo & Cha Jung-won** (actress) | **NEW, missed by the 7 Oct list** (announced 14 Oct). Private ceremony, Seoul. Venue reported as the Shilla Hotel (MyDaily via the invitation, Herald, Sisun); the agencies themselves say only "private". Kim Nam-gil hosts, confirmed by his agency Gilstory ENT on 25 Nov. Text-only invitation under their real names. Agency romanization conflict: Walkhouse vs Workhouse Company. | **CONFIRMED** (date, agency); venue REPORTED | Segye (Yonhap), 2026-10-14: https://www.segye.com/newsView/20261014514051 · Herald, 2026-10-14: https://biz.heraldcorp.com/article/10902772 · CNN Indonesia, 2026-10-14: https://www.cnnindonesia.com/hiburan/20261014151331-234-1415258/ha-jung-wooo-dan-cha-jung-won-akan-menikah-13-desember · Herald, 2026-11-25: https://biz.heraldcorp.com/article/10948806 · Money Today (citing MyDaily), 2026-11-24: https://www.mt.co.kr/entertainment/2026/11/24/2026112405563847689 · JawaPos, 2026-11-28 |
+| **December, day TBA** | **Abe Hoed** & partner (private person) | **No news since 28 Sep.** Melly Goeslaw's "Desember, tanggalnya menyusul" is still the only statement. Watch daily. | **CONFIRMED** (month, from the family) | detikHOT, 2026-09-28 · JawaPos, 2026-09-28 · Medcom, 2026-09-28 (all in the brief) |
+| **Tue 8 Dec?** | **Wika Salim** (dangdut singer) & partner (businessman, private person) | **NEW.** Marriage intention registered at KUA Kebayoran Baru, South Jakarta, on 2 Nov, confirmed by the KUA head; akad "in the Kebayoran Baru district". The 8 Dec date rests on JawaPos alone (30 Nov, quoting the KUA head); Liputan6 (27 Nov) and Okezone (29 Nov) say the KUA gave no date. The couple have not announced. | Registration CONFIRMED; **date REPORTED** | Liputan6, 2026-11-27 · Okezone, 2026-11-29 · JawaPos, 2026-11-30 (URLs name the partner; see `wika-salim.md`) |
+| **Sat 26 Dec** | **Seo In-young** (ex-Jewelry) & partner (CEO, private person) | **NEW.** She announced the date herself on her YouTube channel on Wed 4 Nov. Small church wedding, no 축가, no flowers; church not named. Second marriage. | **CONFIRMED** (by herself, 5+ outlets) | MyDaily, 2026-11-04: https://www.mydaily.co.kr/page/view/2026110421145852624 · Segye, 2026-11-05: https://www.segye.com/newsView/20261105502748 · eToday: https://www.etoday.co.kr/news/view/2644288 · NewDaily, 2026-11-05 |
+| December, day not given | Lee Jin-woo (musical actor) & partner (private) | Announced 30 Nov by handwritten letter. Low interest in Indonesia; not on the site. | CONFIRMED (month) | Ilgan Sports, 2026-11-30: https://isplus.com/article/view/isp202611300133 · Sports World, 2026-11-30 |
+
+Nothing else found for December among Indonesian celebrities: searches for "menikah Desember 2026",
+"akad Desember 2026" and the remaining names on this list turned up no new dated wedding.
+
+### Status changes since 7 Oct (for the Monday clean-up)
+
+- **Asnawi Mangkualam & Yuriska Patricia: married Sun 1 Nov 2026** (iNews; Popbela/Popmama give JS Luwansa,
+  Jakarta, one media group). Our article still has its HARI H placeholder.
+- **Hana Malasan & Sean Gelael: married Sat 21 Nov 2026** (detikHOT, Wolipop, VIVA, iNews). No article on the site.
+- **Gege Elisa: reported married in Bali, November 2026** (IDN Times, Popmama: one group; 7 vs 8 Nov conflict;
+  one outlet says unconfirmed). Our article still has its HARI H placeholders. Verify before touching.
+- **DJ Una: engagement called off** (iNews via RCTI+, mid-Oct 2026: "batal menikah"). Remove from the list
+  after a second outlet is checked.
+- Korean: Song Ji-ho & Kim So-ri (reported 23 Oct, Samcheonggak), Kang Kyun-sung (30 Oct), Yoon Jong-hoon
+  (1 Nov), Lee You-jin (14 Nov), Kwak Si-yang (28 Nov) all held. Our Yoon, Lee, Kwak and Song articles still
+  carry HARI H placeholders: the 48-hour window was missed for all of them.
+- Also found, outside December: Lee Kyu-han & Solbi, April 2027 (IDN Times, 2026-10-18; needs a second
+  source); Claresta Taufan engaged 24 Nov (ANTARA). Baek Jin-hee still Sat 23 Jan 2027.
+
+### December publishing plan (proposed, 09:00 WIB unless noted; nothing is imported yet)
+
+| When (WIB) | Piece | Notes |
+|---|---|---|
+| Wed 2 Dec 09:00 | **Roundup refresh**: `jadwal-pernikahan-artis-2026-2027` (new title, Ha Jung Woo, Seo In Young, "Sudah berlangsung") | Body refresh of a published article, `published_at` unchanged |
+| Thu 3 Dec 09:00 | **Preview, new**: `pernikahan-ha-jung-woo-cha-jung-won` (ID + EN) | Needs verification pass 1 on 2 Dec and a header photo; not backdated |
+| Mon 7 Dec 09:00 | **Run-up refresh**: `pernikahan-ji-ye-eun-vata` (new "Menjelang hari H" section) | Wedding week; same article, body refresh |
+| Tue 8 to Wed 9 Dec | Wika Salim: watch only | Recap Wed 9 Dec 19:00 only if two outlet groups cover the akad **and** the owner wants her on the beat |
+| Sat 12 Dec 19:00 (fallback Sun 13 Dec 09:00) | **Wedding day**: fill the HARI H sections of `pernikahan-ji-ye-eun-vata`; roundup refresh | Within 24 h, two sources per fact, then pass 2 |
+| Mon 14 Dec 09:00 | **Wedding day**: fill `pernikahan-ha-jung-woo-cha-jung-won`; roundup refresh | Private ceremony, expect agency photos only; Sunday 19:00 if they land early |
+| Day after the akad | **Abe Hoed**: fill `pernikahan-abe-hoed`; roundup refresh | Date TBA; add to the roundup the day a date is announced |
+| Sun 27 Dec 09:00 | Roundup refresh (Seo In Young held, January only) | No standalone piece for Seo In Young unless the owner asks |
+| Early Jan | Roundup retitle for 2027 and add new engagements | |
+
+House pattern followed: previews were published 26 to 31 Oct, one a day, about two weeks before each wedding;
+the day's facts go into the same article afterwards, never a separate recap; slots are 09:00 and 19:00 WIB.
+
+---
+
 ## The list
 
 **Confidence scale.** CONFIRMED means the couple, their family or their agency announced a wedding **date or month**, and two or more outlets carry it. REPORTED means everything else on this list: an engagement with no date, or only a year or a window ("end of 2026 or early 2027"). Rumours are left out. Where the couple themselves stated a year, the Status column says so.

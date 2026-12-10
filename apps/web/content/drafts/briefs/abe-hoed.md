@@ -222,3 +222,20 @@ Times are WIB. Titles that contain the fiancée's name are shown with "[partner]
 | S14 | kumparan | Putra Melly Goeslaw, Abbe Hoed, Resmi Melamar Putri Bamsoet, [partner] | (kumparanHITS) | Sun 27 Sep 2026 16:00 | kumparan.com/kumparanhits/putra-melly-goeslaw-abbe-hoed-resmi-melamar-putri-bamsoet-[partner]-28GTJt3q7pj (URL redacted; search the outlet + headline) |
 | S15 | Harapan Rakyat (recap of iNews, not independent) | Abe Hoed dan Putri Bamsoet Akan Menikah, Lamaran Digelar 26 September 2026 | Sinta Desi Arini | Mon 28 Sep 2026 14:41 | https://www.harapanrakyat.com/2026/09/abe-hoed-dan-putri-bamsoet-akan-menikah-lamaran-digelar-26-september-2026/ |
 | S16 | Merdeka.com (KLY) | Bikin Haru, ini Momen Melly Goeslaw dan Anto Hoed saat Mengantar Putranya ke Bandara yang Akan Kuliah di Australia | | Jul 2024 | https://www.merdeka.com/artis/bikin-haru-ini-momen-melly-goeslaw-dan-anto-hoed-saat-mengantar-putranya-ke-bandara-yang-akan-kuliah-di-australia-162317-mvk.html |
+
+---
+
+## Update 1 Dec 2026
+
+Searched 2026-12-01 (Indonesian queries on the akad, invitation, date, Melly Goeslaw, Bamsoet). **No new
+facts since 28 Sep 2026.** Every hit is from 27 to 29 Sep (detikHOT, JawaPos, Medcom, kumparan, Grid,
+tvOneNews) repeating Melly Goeslaw: "akad dan resepsi akan diadakan di bulan Desember. Nanti tanggalnya
+menyusul". One blog (metasanjaya) calls the December plan "belum terbukti"; it is not an outlet and is
+ignored. Status stays **CONFIRMED (month, from the family), day TBA**.
+
+No change made to `pernikahan-abe-hoed.md`. Its line "Sampai artikel ini ditulis pada 8 Oktober 2026, tanggal
+dan tempatnya belum diumumkan" is still true as a dated statement.
+
+Watch daily through December: detikHOT, Kompas, Insertlive, and Melly Goeslaw's and Abe's own accounts.
+If an akad date appears, check it with two outlet groups, then add it to the jadwal roundup the same day.
+Reminder: the partner stays unnamed (three spellings in the press; private person).

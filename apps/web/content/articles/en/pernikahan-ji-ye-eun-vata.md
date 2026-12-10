@@ -16,6 +16,9 @@ This article gathers what is already known about the couple, from the way they m
 - **Monday, 13 April 2026:** Ji Ye Eun's agency, CP Entertainment, confirmed that the two were dating.
 - **Wednesday, 2 September 2026, morning in Korea:** both agencies confirm the wedding.
 - **Wednesday, 2 September 2026, evening:** the two announce the wedding in an Instagram post each.
+- **Sunday, 25 October 2026:** on *Running Man*, Yoo Jae-suk confirms he will host the wedding, and Kim Jong-kook says he will sing at it.
+- **Monday, 2 November 2026:** Ji Ye Eun hands out her wedding invitations to colleagues in the first video of her new YouTube series.
+- **Sunday, 29 November 2026:** on *Running Man*, Ji Ye Eun says the wedding photos have been taken.
 - **Saturday, 12 December 2026:** the wedding, falling on Vata's birthday.
 - **Venue:** an undisclosed location in Seoul.
 
@@ -59,7 +62,17 @@ Two things in this story are easy to borrow. A proposal doesn't have to happen i
 
 Indonesian couples often choose a date by weton or shio reckoning, or simply pick one that is easy to remember. One partner's birthday is a personal choice. If you go for it, agree early on how you will celebrate both occasions every year, so that the birthday doesn't get lost behind the anniversary, or the other way round.
 
-<!-- HARI H: confirm the wedding did take place on Saturday, 12 December 2026, plus the time, the venue name in Seoul, private or not, who attended (Running Man members, We Dem Boyz members), the officiant (주례) or pastor if named (do not name anyone who is not a public figure), the MC (사회), the singers (축가; Kim Jong-kook was jokingly asked on Running Man, do not write it unless confirmed). Every fact needs two sources. End with one idea an Indonesian couple can borrow. -->
+## Before the day: the invitation, the host and the song
+
+In the weeks before the wedding, some of the plans came out on camera. On the *Running Man* episode that aired on Sunday, 25 October 2026, Yoo Jae-suk confirmed that he will host Ji Ye Eun's wedding. Kim Jong-kook, their colleague on the same show, said he will sing at the wedding, and promised to sing whatever song the couple asks for. Korean media also reported from that episode that We Dem Boyz, the dance crew Vata leads, will perform a congratulatory dance at their friend's wedding.
+
+On Monday, 2 November 2026, Ji Ye Eun posted the first video of her new YouTube series, *뭐하지예은* (roughly "What shall Ye Eun do?"), on the Studio Modak channel. In it she hands her wedding invitation in person to the *Running Man* cast and to her colleagues on the comedy show *직장인들* ("Office Workers"). The invitation is not an off-the-shelf design: a friend of hers drew the artwork.
+
+Then, on the *Running Man* episode that aired on Sunday, 29 November 2026, she said the wedding photo shoot is done and that she is happy with the results. The photos have not been released.
+
+There are two ideas to take from this. First, an invitation illustrated by a friend or relative who draws can feel very personal, especially for the invitations you deliver by hand to the people closest to you. Ask for the artwork well ahead, and prepare a digital version for invitations sent over WhatsApp. Second, if close friends agree to host or to sing, settle the length and the running order with them early, so they can still enjoy the party as guests.
+
+<!-- HARI H: confirm the wedding did take place on Saturday, 12 December 2026, plus the time, the venue name in Seoul, private or not, who attended (Running Man members, We Dem Boyz members), the officiant (주례) or pastor if named (do not name anyone who is not a public figure). Yoo Jae-suk (host), Kim Jong-kook (song) and a We Dem Boyz dance are PLANNED according to two sources (see the brief, update of 1 Dec); on the day, write them as fact only if two sources report that they happened, and name the song only if two sources do. Kim Won-hoon as host of the second part comes from one outlet only: leave it out unless confirmed. Every fact needs two sources. End with one idea an Indonesian couple can borrow. -->
 
 <!-- HARI H: the gown and the groom's suit, the designer if two sources name one, hanbok for the 폐백 if photos show it. The couple's own wedding photos must not be used as the header image. End with one idea to borrow. -->
 
@@ -73,6 +86,8 @@ Indonesian couples often choose a date by weton or shio reckoning, or simply pic
 - A proposal in a familiar place, with a letter you wrote yourself, can be as memorable as one somewhere grand.
 - Talk about how the two of you argue before the wedding day.
 - If you choose a birthday as your wedding date, agree on how to celebrate both every year.
+- An invitation illustrated by a friend feels personal; prepare a digital version too.
+- If close friends host or sing, agree on the length and running order early.
 
 ## References
 
@@ -89,3 +104,9 @@ This article was put together with the help of the sources below. Our thanks to 
 - [TV Report: Ji Ye Eun Moved by Vata's Proposal, on Running Man](https://tvreport.co.kr/broadcast/article/1075388/)
 - [Wolipop: Church Friends Ji Ye Eun and Vata Fell in Love, and Now They Are Getting Married](https://wolipop.detik.com/entertainment-news/d-8645043/teman-satu-gereja-ji-ye-eun-vata-cinlok-hingga-berlanjut-ke-pernikahan)
 - [CNN Indonesia: Ji Ye-eun and Vata to Marry in December 2026](https://www.cnnindonesia.com/hiburan/20260902090710-234-1399019/ji-ye-eun-dan-vata-bakal-menikah-desember-2026)
+- [Tenasia: Ji Ye Eun and Vata's Wedding Line-up, Yoo Jae-suk Hosting and Kim Jong-kook Singing (Running Man)](https://www.tenasia.co.kr/article/2026102537144)
+- [Mediafine: Yoo Jae-suk Hosts, Kim Jong-kook Sings and We Dem Boyz Dance at Ji Ye Eun and Vata's Wedding](https://www.mediafine.co.kr/news/articleView.html?idxno=93674)
+- [My Daily: Yoo Jae-suk to Host and Kim Jong-kook to Sing at Ji Ye Eun and Vata's Wedding](https://www.mydaily.co.kr/page/view/2026110220542681807)
+- [MK Sports: Yoo Jae-suk Moved as Ji Ye Eun Shares a Special Invitation Ahead of Her December Wedding](https://www.mksports.co.kr/news/entertain/12193988)
+- [Topstar News: The Host and the Singer at Ji Ye Eun and Vata's Wedding, Invitations Handed Out](https://www.topstarnews.net/news/articleView.html?idxno=16266534)
+- [Tenasia: Ji Ye Eun in the Run-up to Her Wedding](https://www.tenasia.co.kr/article/2026112966734)

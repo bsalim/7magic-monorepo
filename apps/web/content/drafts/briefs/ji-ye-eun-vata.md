@@ -275,3 +275,28 @@ Notes for the checker:
 - Tenasia (2024-12-24, Running Man membership) could not be fetched (DNS failure).
 - Weekdays checked: 2026-04-13 Mon, 2026-09-02 Wed, 2026-09-03 Thu, 2026-09-13 Sun, 2026-09-14 Mon,
   2026-12-12 Sat.
+
+---
+
+## Update 1 Dec 2026 (run-up facts, added to the ID and EN drafts)
+
+Searched 2026-12-01. Date (Sat 12 Dec 2026) and city (Seoul, "서울 모처") unchanged; **venue still not
+named** by either agency or any outlet. Running Man aired Sun 25 Oct and Sun 29 Nov (both Sundays, checked).
+
+| Fact | Status | Sources |
+|---|---|---|
+| Yoo Jae-suk will host (사회) | Printed (planned) | Tenasia 2026-10-25 20:29, 김은정: https://www.tenasia.co.kr/article/2026102537144 · MyDaily 2026-11-02 23:11, 한소희: https://www.mydaily.co.kr/page/view/2026110220542681807 · Topstar 2026-11-02 22:45, 유혜지: https://www.topstarnews.net/news/articleView.html?idxno=16266534 · MyDaily 2026-11-28 09:27: https://www.mydaily.co.kr/page/view/2026112618580771849 |
+| Kim Jong-kook will sing (축가), "any song they want" | Printed (planned) | Tenasia 10-25 · MyDaily 11-02 · Topstar 11-02 · MyDaily 11-28 |
+| We Dem Boyz will perform a congratulatory dance (축무) | Printed (planned) | Tenasia 10-25 · Mediafine 2026-10-26 06:52, 오서윤: https://www.mediafine.co.kr/news/articleView.html?idxno=93674 |
+| Invitation illustrated by a friend, handed out in the first episode of 뭐하지예은 (Studio Modak, YouTube, Mon 2 Nov) to the Running Man and 직장인들 casts | Printed | MK Sports 2026-11-02 22:11: https://www.mksports.co.kr/news/entertain/12193988 · MyDaily 11-02 · Topstar 11-02 |
+| Wedding photos taken, she is pleased with them (Running Man, 29 Nov) | Printed, photos not released | OSEN via Nate 2026-11-29 19:09 (page garbled on fetch, headline readable): https://news.nate.com/view/20261129n14520 · search summary of the same episode; **pass 1 to reopen OSEN** |
+| Song Ji-hyo and Ji Suk-jin offered to sing; she declined ("퀄리티 있게 하고 싶다") | Not printed (colour only) | Tenasia 10-25 |
+| Kim Won-hoon hosts part 2 (2부 사회) | **Single source, do not print** | 재경일보 2026-11-03: https://news.jkn.co.kr/post/1067285 |
+| "Family and close friends only" | **Do not print**: only mbcdy.com (low quality) and a mirror site | |
+| Newsen 2026-11-29 piece | Fetched garbled; ignore its "announced 28 Nov" reading | |
+
+Also: she becomes the first married female regular in Running Man's history (Tenasia 11-29); not printed,
+one source.
+
+The HARI H comment in both drafts was updated: Yoo, Kim and the We Dem Boyz dance are *planned*, so on the day
+they are written as fact only when two outlets report they happened.

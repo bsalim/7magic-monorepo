@@ -445,3 +445,27 @@ source); Jang Dong Yoon & Kim Seung Yoon day (10 Oct, media-reported only).
 - Song Ji Ho & Kim So Ri: confirm day (Tenasia says 23 Oct) with a second source.
 - After each wedding, move the entry to a "sudah berlangsung" line or remove it, and add new
   confirmed couples (two sources each).
+
+---
+
+## Update 1 Dec 2026 (draft refreshed in the repo, not imported)
+
+Title and excerpt now say "Desember 2026 sampai Januari 2027"; slug unchanged. Past weddings moved to a short
+"Sudah berlangsung" list with links to our own articles. Changes, with the sources added to Referensi:
+
+- **Added: Ha Jung Woo & Cha Jung Won, Sun 13 Dec 2026**, CONFIRMED (Walkhouse/Saram, 14 Oct). Venue printed
+  only as "dilaporkan di Hotel Shilla". See `ha-jung-woo-cha-jung-won.md`.
+- **Added: Seo In Young, Sat 26 Dec 2026**, CONFIRMED by herself on her YouTube channel 개과천선 서인영
+  (Wed 4 Nov), carried by MyDaily (2026-11-04), Segye (2026-11-05), eToday, NewDaily, MHN. Small church
+  ceremony, no 축가, no flowers. Partner (CEO of the content company NP, named by the press) treated as a
+  private person. Church not named anywhere. Remarriage (first marriage Feb 2023, divorced the next year).
+- **Abe Hoed** moved into the table as "Desember 2026, tanggal belum diumumkan" (month CONFIRMED by family).
+- **Held, now in "Sudah berlangsung":** Song Ji Ho & Kim So Ri (Oct; 23 Oct at Samcheonggak rests on Tenasia
+  as relayed by TV Report, so only the month is printed), Jang Dong Yoon (10 Oct), Kang Kyun Sung (30 Oct),
+  Yoon Jong Hoon (1 Nov), Asnawi & Yuriska (1 Nov; JS Luwansa rests on the IDN group only, not printed),
+  Gusti Sura (early Nov), Lee You Jin (14 Nov), Hana Malasan & Sean Gelael (21 Nov; detik, Wolipop, Viva,
+  iNews), Kwak Si Yang (28 Nov; Edaily, Star News, Topstar, allkpop).
+- **Left out:** Gege Elisa's Bali wedding (IDN Times and Popmama, one group; date conflict 7 vs 8 Nov; one
+  outlet says unconfirmed). Wika Salim (date single-source, and every outlet URL names her private partner;
+  see `wika-salim.md`). Lee Jin-woo (musical actor, December, no day; low interest in Indonesia).
+- The "Kalau Anda juga menikah" section was rewritten for December and January weekends.
