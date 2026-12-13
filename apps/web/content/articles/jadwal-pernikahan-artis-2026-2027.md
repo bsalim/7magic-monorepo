@@ -33,7 +33,7 @@ Abe Hoed, putra bungsu Melly Goeslaw dan Anto Hoed, melamar calon istrinya, yang
 
 Ji Ye Eun adalah aktris dan anggota tetap *Running Man*. Vata adalah penari dan koreografer, pemimpin kru We Dem Boyz yang menjadi runner-up di acara Mnet *Street Man Fighter* (2022). Keduanya saling mengenal dari gereja yang sama.
 
-Mereka memilih 12 Desember 2026, hari ulang tahun Vata, sebagai tanggal pernikahan. Agensi Ji, CP Entertainment, dan agensi Vata, ARA, mengonfirmasi rencana ini pada 2 September 2026. Pernikahannya akan digelar di Seoul, dan nama tempatnya tidak diumumkan. Di *Running Man* yang tayang 25 Oktober, Yoo Jae-suk membenarkan bahwa ia akan menjadi pembawa acara, dan Kim Jong-kook menyatakan akan menyanyikan lagu pernikahan. Persiapan lainnya kami rangkum di [artikel tentang pernikahan Ji Ye Eun dan Vata](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-ji-ye-eun-vata).
+Mereka memilih 12 Desember 2026, hari ulang tahun Vata, sebagai tanggal pernikahan. Agensi Ji, CP Entertainment, dan agensi Vata, ARA, mengonfirmasi rencana ini pada 2 September 2026. Mereka menikah pada hari itu di Raum Art Center, Gangnam, Seoul. Sesuai yang diumumkan di *Running Man* pada 25 Oktober, Yoo Jae-suk membawakan acara dan Kim Jong-kook menyanyikan lagu pernikahan. Cerita lengkap hari pernikahannya ada di [artikel tentang pernikahan Ji Ye Eun dan Vata](https://7magicwedding.com/artikel/pernikahan-selebriti/pernikahan-ji-ye-eun-vata).
 
 ### Ha Jung Woo dan Cha Jung Won: Minggu, 13 Desember
 
