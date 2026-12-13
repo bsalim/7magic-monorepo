@@ -2,14 +2,14 @@
 slug: "pernikahan-ji-ye-eun-vata"
 slug_en: "ji-ye-eun-vata-wedding"
 title_en: "Ji Ye Eun and Vata's Wedding: Friends from Church, Marrying on the Groom's Birthday"
-excerpt_en: "Ji Ye Eun of Running Man and Vata, leader of the dance crew We Dem Boyz, will marry on 12 December 2026, which is Vata's birthday. Here is what we know about them so far, from the church where they met to a proposal along a path of candles, and the ideas you can borrow."
+excerpt_en: "Ji Ye Eun of Running Man and Vata, leader of the dance crew We Dem Boyz, married on 12 December 2026, Vata's birthday, with Yoo Jae-suk hosting and Kim Jong-kook singing. Their story from the church where they met to the wedding day, and the ideas you can borrow."
 ---
 
 Ji Ye Eun admitted she had struggled to find the right time and the right way to share the news. "I'm getting married," she wrote on Instagram on Wednesday, 2 September 2026. On the same day, Vata posted the same news from his own account, and both their agencies confirmed it to the Korean press.
 
-They will marry on Saturday, 12 December 2026, in Seoul. That date is Vata's birthday. Their relationship only went public in April 2026, and Korean media wrote that the two had been dating for about a year at the time of the announcement. The venue has not been announced.
+They married on Saturday, 12 December 2026, at Raum Art Center in Seoul. That date is Vata's birthday. Their relationship only went public in April 2026, and Korean media wrote that the two had been dating for about a year at the time of the announcement.
 
-This article gathers what is already known about the couple, from the way they met to the story of the proposal. We will fill in the wedding-day sections once the wedding has taken place.
+This article follows the couple from the way they met and the story of the proposal to their wedding day.
 
 ## What we know so far
 
@@ -20,7 +20,7 @@ This article gathers what is already known about the couple, from the way they m
 - **Monday, 2 November 2026:** Ji Ye Eun hands out her wedding invitations to colleagues in the first video of her new YouTube series.
 - **Sunday, 29 November 2026:** on *Running Man*, Ji Ye Eun says the wedding photos have been taken.
 - **Saturday, 12 December 2026:** the wedding, falling on Vata's birthday.
-- **Venue:** an undisclosed location in Seoul.
+- **Venue:** Raum Art Center, Yeoksam-dong, Gangnam, Seoul.
 
 ## Who Ji Ye Eun and Vata are
 
@@ -58,7 +58,7 @@ Two things in this story are easy to borrow. A proposal doesn't have to happen i
 
 ## Marrying on Vata's birthday
 
-12 December 2026 falls on a Saturday, and it is Vata's birthday. Korean media said only that the wedding will be held at a location in Seoul. The venue's name and the order of events have not been announced.
+12 December 2026 falls on a Saturday, and it is Vata's birthday. For months Korean media said only that it would be somewhere in Seoul. On the day, the venue turned out to be Raum Art Center in Gangnam.
 
 Indonesian couples often choose a date by weton or shio reckoning, or simply pick one that is easy to remember. One partner's birthday is a personal choice. If you go for it, agree early on how you will celebrate both occasions every year, so that the birthday doesn't get lost behind the anniversary, or the other way round.
 
@@ -72,11 +72,15 @@ Then, on the *Running Man* episode that aired on Sunday, 29 November 2026, she s
 
 There are two ideas to take from this. First, an invitation illustrated by a friend or relative who draws can feel very personal, especially for the invitations you deliver by hand to the people closest to you. Ask for the artwork well ahead, and prepare a digital version for invitations sent over WhatsApp. Second, if close friends agree to host or to sing, settle the length and the running order with them early, so they can still enjoy the party as guests.
 
-<!-- HARI H: confirm the wedding did take place on Saturday, 12 December 2026, plus the time, the venue name in Seoul, private or not, who attended (Running Man members, We Dem Boyz members), the officiant (주례) or pastor if named (do not name anyone who is not a public figure). Yoo Jae-suk (host), Kim Jong-kook (song) and a We Dem Boyz dance are PLANNED according to two sources (see the brief, update of 1 Dec); on the day, write them as fact only if two sources report that they happened, and name the song only if two sources do. Kim Won-hoon as host of the second part comes from one outlet only: leave it out unless confirmed. Every fact needs two sources. End with one idea an Indonesian couple can borrow. -->
+## The wedding day at Raum Art Center
 
-<!-- HARI H: the gown and the groom's suit, the designer if two sources name one, hanbok for the 폐백 if photos show it. The couple's own wedding photos must not be used as the header image. End with one idea to borrow. -->
+Ji Ye Eun and Vata married on Saturday, 12 December 2026, at Raum Art Center in Yeoksam-dong, Gangnam, Seoul. As announced back in October, Yoo Jae-suk hosted the first part of the ceremony, and the comedian Kim Won-hoon hosted the second.
 
-<!-- HARI H: the reception or meal after the ceremony, a dance by We Dem Boyz if two sources report it, celebrity guests named by two sources, any statement from CP Entertainment or ARA that day, new posts from either of them, honeymoon plans if announced. Do not write anything about plans for children. End with one idea to borrow. -->
+Several friends sang congratulatory songs. Kim Jong-kook sang one of his own, "사랑스러워" (roughly "Lovely"), and the singer Byul sang too. In the more relaxed second part, the comedian Jo Hye-ryun took the stage and sang as well. We Dem Boyz, the dance crew Vata leads, also took the stage for their friend.
+
+Photos and video from the day spread through guests' Instagram posts. Korean media also reported that the couple have put their honeymoon off because of work.
+
+One idea you can borrow: if your celebration runs long, split it into two parts with different moods. A solemn first part led by one host, then a more relaxed second part, for songs and dances from friends, led by another.
 
 ## What you can borrow
 
@@ -88,6 +92,7 @@ There are two ideas to take from this. First, an invitation illustrated by a fri
 - If you choose a birthday as your wedding date, agree on how to celebrate both every year.
 - An invitation illustrated by a friend feels personal; prepare a digital version too.
 - If close friends host or sing, agree on the length and running order early.
+- A long celebration can be split in two: a solemn part and a relaxed part, each with its own host.
 
 ## References
 
@@ -110,3 +115,7 @@ This article was put together with the help of the sources below. Our thanks to 
 - [MK Sports: Yoo Jae-suk Moved as Ji Ye Eun Shares a Special Invitation Ahead of Her December Wedding](https://www.mksports.co.kr/news/entertain/12193988)
 - [Topstar News: The Host and the Singer at Ji Ye Eun and Vata's Wedding, Invitations Handed Out](https://www.topstarnews.net/news/articleView.html?idxno=16266534)
 - [Tenasia: Ji Ye Eun in the Run-up to Her Wedding](https://www.tenasia.co.kr/article/2026112966734)
+- [SPOTV News: Ji Ye Eun and Vata Marry, with Yoo Jae-suk Hosting and Kim Jong-kook Singing "사랑스러워"](https://www.spotvnews.co.kr/news/articleView.html?idxno=1024965)
+- [Star News: Ji Ye Eun and Vata Are Now Married](https://www.starnewskorea.com/star/2026/12/12/2026121221295189084)
+- [Money Today: Ji Ye-eun and Vata Tie the Knot with Yoo Jae-suk as Host and Kim Jong-kook Singing](https://www.mt.co.kr/en/entertainment/2026/12/12/2026121219380092170)
+- [Ilgan Sports: Jo Hye-ryun Sings in the Second Part of Ji Ye Eun and Vata's Wedding](https://isplus.com/article/view/isp202612130020)

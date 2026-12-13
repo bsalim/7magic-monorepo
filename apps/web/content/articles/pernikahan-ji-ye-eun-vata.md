@@ -3,7 +3,7 @@ title_id: "Pernikahan Ji Ye Eun dan Vata: Teman Satu Gereja yang Menikah di Hari
 title_en: "Ji Ye Eun and Vata's Wedding: Friends from Church, Marrying on the Groom's Birthday"
 slug: "pernikahan-ji-ye-eun-vata"
 category: "pernikahan-selebriti"
-excerpt_id: "Ji Ye Eun dari Running Man dan Vata, pemimpin kru tari We Dem Boyz, akan menikah pada 12 Desember 2026, tepat di hari ulang tahun Vata. Ini yang sudah diketahui tentang mereka, dari gereja tempat mereka bertemu sampai lamaran dengan jalur lilin, dan ide yang bisa Anda pinjam."
+excerpt_id: "Ji Ye Eun dari Running Man dan Vata, pemimpin kru tari We Dem Boyz, menikah pada 12 Desember 2026, tepat di hari ulang tahun Vata, dengan Yoo Jae-suk sebagai pembawa acara dan Kim Jong-kook menyanyikan lagu. Kisah mereka dari gereja tempat mereka bertemu sampai hari pernikahan, dan ide yang bisa Anda pinjam."
 author: "Fiona"
 date: TBD
 status: draft
@@ -11,9 +11,9 @@ status: draft
 
 Ji Ye Eun mengaku sempat bingung mencari waktu dan cara yang tepat untuk menyampaikan kabar ini. "Saya menikah," tulisnya di Instagram pada Rabu, 2 September 2026. Pada hari yang sama, Vata mengunggah kabar yang sama dari akunnya sendiri, dan agensi keduanya membenarkannya kepada media Korea.
 
-Mereka akan menikah pada Sabtu, 12 Desember 2026, di Seoul. Tanggal itu adalah hari ulang tahun Vata. Hubungan mereka baru diakui ke publik pada April 2026, dan media Korea menulis bahwa keduanya sudah berpacaran sekitar setahun saat pengumuman. Tempat pernikahannya belum diumumkan.
+Mereka menikah pada Sabtu, 12 Desember 2026, di Raum Art Center, Seoul. Tanggal itu adalah hari ulang tahun Vata. Hubungan mereka baru diakui ke publik pada April 2026, dan media Korea menulis bahwa keduanya sudah berpacaran sekitar setahun saat pengumuman.
 
-Artikel ini merangkum apa yang sudah diketahui tentang pasangan ini, dari cara mereka bertemu sampai cerita lamarannya. Bagian tentang hari pernikahan akan kami lengkapi setelah acaranya berlangsung.
+Artikel ini merangkum perjalanan pasangan ini, dari cara mereka bertemu dan cerita lamarannya sampai hari pernikahan mereka.
 
 ## Yang sudah diketahui
 
@@ -24,7 +24,7 @@ Artikel ini merangkum apa yang sudah diketahui tentang pasangan ini, dari cara m
 - **Senin, 2 November 2026:** Ji Ye Eun membagikan undangan pernikahannya kepada rekan-rekannya dalam video pertama seri YouTube barunya.
 - **Minggu, 29 November 2026:** di *Running Man*, Ji Ye Eun bercerita bahwa foto pernikahannya sudah selesai dibuat.
 - **Sabtu, 12 Desember 2026:** pernikahan, bertepatan dengan hari ulang tahun Vata.
-- **Tempat:** sebuah lokasi di Seoul yang tidak disebutkan.
+- **Tempat:** Raum Art Center, Yeoksam-dong, Gangnam, Seoul.
 
 ## Siapa Ji Ye Eun dan Vata
 
@@ -62,7 +62,7 @@ Dua hal dari cerita ini mudah ditiru. Lamaran tidak harus di restoran atau tempa
 
 ## Menikah di hari ulang tahun Vata
 
-Tanggal 12 Desember 2026 jatuh pada hari Sabtu, dan hari itu Vata berulang tahun. Media Korea hanya menyebut pernikahan akan digelar di sebuah lokasi di Seoul. Nama tempat dan susunan acaranya belum diumumkan.
+Tanggal 12 Desember 2026 jatuh pada hari Sabtu, dan hari itu Vata berulang tahun. Selama berbulan-bulan media Korea hanya menyebut sebuah lokasi di Seoul. Pada hari H, tempatnya ternyata Raum Art Center di Gangnam.
 
 Pasangan Indonesia biasa memilih tanggal lewat hitungan weton, shio, atau sekadar tanggal yang mudah diingat. Tanggal ulang tahun salah satu pengantin adalah pilihan yang personal. Kalau Anda memilihnya, sepakati sejak awal bagaimana merayakan dua momen itu setiap tahun, supaya ulang tahun tidak tenggelam oleh ulang tahun pernikahan, atau sebaliknya.
 
@@ -76,11 +76,15 @@ Lalu di episode *Running Man* yang tayang pada Minggu, 29 November 2026, ia berc
 
 Ada dua ide yang bisa Anda ambil dari sini. Pertama, undangan dengan gambar tangan dari teman atau kerabat yang pandai menggambar bisa membuat undangan terasa sangat pribadi, terutama untuk undangan yang Anda antar sendiri ke orang-orang terdekat. Mintalah gambarnya jauh hari, lalu siapkan versi digitalnya untuk undangan lewat WhatsApp. Kedua, kalau teman dekat Anda bersedia menjadi pembawa acara atau mengisi lagu, sepakati dari awal durasi dan urutan acaranya supaya mereka tetap bisa menikmati pesta sebagai tamu.
 
-<!-- HARI H: pastikan tanggal Sabtu, 12 Desember 2026 benar terjadi, jam, nama venue di Seoul, tertutup atau tidak, siapa yang hadir (anggota Running Man, anggota We Dem Boyz), pemimpin upacara (주례) atau pendeta kalau disebut (jangan namai orang yang bukan figur publik). Yoo Jae-suk (pembawa acara), Kim Jong-kook (lagu) dan tarian We Dem Boyz sudah DIRENCANAKAN menurut dua sumber (lihat brief, update 1 Des); di hari H tulis sebagai fakta hanya kalau dua sumber melaporkan hal itu benar terjadi, dan sebut lagu yang dinyanyikan hanya kalau dua sumber menyebutnya. Kim Won-hoon sebagai pembawa acara bagian kedua hanya dari satu media: jangan tulis kecuali dikonfirmasi. Setiap fakta harus dari dua sumber. Akhiri dengan satu ide yang bisa ditiru pasangan Indonesia. -->
+## Hari pernikahan di Raum Art Center
 
-<!-- HARI H: gaun dan setelan pengantin, nama desainer kalau disebut dua sumber, hanbok untuk 폐백 kalau ada fotonya. Foto pernikahan milik pasangan tidak boleh dipakai sebagai gambar utama. Akhiri dengan satu ide yang bisa ditiru. -->
+Ji Ye Eun dan Vata menikah pada Sabtu, 12 Desember 2026, di Raum Art Center, Yeoksam-dong, Gangnam, Seoul. Sesuai rencana yang diumumkan sejak Oktober, Yoo Jae-suk membawakan acara bagian pertama, lalu komedian Kim Won-hoon membawakan bagian kedua.
 
-<!-- HARI H: resepsi atau jamuan setelah upacara, tarian dari We Dem Boyz kalau diberitakan dua sumber, tamu selebriti yang disebut dua sumber, pernyataan CP Entertainment atau ARA di hari itu, unggahan baru dari keduanya, rencana bulan madu kalau diumumkan. Jangan menulis apa pun tentang rencana punya anak. Akhiri dengan satu ide yang bisa ditiru. -->
+Beberapa sahabat menyumbang lagu ucapan selamat. Kim Jong-kook menyanyikan lagunya sendiri, "사랑스러워" (kurang lebih "Menyenangkan Hati"), dan penyanyi Byul juga bernyanyi. Di bagian kedua yang lebih santai, komedian Jo Hye-ryun ikut naik panggung dan bernyanyi. We Dem Boyz, kru tari yang dipimpin Vata, juga tampil di panggung untuk sahabat mereka.
+
+Foto dan video dari acara itu beredar lewat unggahan Instagram para tamu. Media Korea juga melaporkan bahwa pasangan ini menunda bulan madu karena jadwal kerja.
+
+Satu ide yang bisa Anda pinjam: kalau acara Anda panjang, bagi menjadi dua bagian dengan suasana berbeda. Bagian pertama yang khidmat dipandu satu pembawa acara, lalu bagian kedua yang lebih santai, untuk lagu dan tarian dari teman-teman, dipandu pembawa acara lain.
 
 ## Yang bisa Anda tiru
 
@@ -92,6 +96,7 @@ Ada dua ide yang bisa Anda ambil dari sini. Pertama, undangan dengan gambar tang
 - Kalau memilih tanggal ulang tahun sebagai hari pernikahan, sepakati cara merayakan keduanya setiap tahun.
 - Undangan dengan gambar tangan dari teman membuat undangan terasa pribadi; siapkan juga versi digitalnya.
 - Kalau teman dekat menjadi pembawa acara atau penyanyi, sepakati durasi dan urutan acaranya sejak awal.
+- Acara yang panjang bisa dibagi dua: bagian yang khidmat dan bagian yang santai, masing-masing dengan pembawa acaranya sendiri.
 
 ## Referensi
 
@@ -114,3 +119,7 @@ Artikel ini disusun dengan bantuan sumber-sumber berikut. Terima kasih kepada pa
 - [MK Sports: Yoo Jae-suk Terharu, Ji Ye Eun Membagikan Undangan Istimewa Menjelang Pernikahan Desember](https://www.mksports.co.kr/news/entertain/12193988)
 - [Topstar News: Pembawa Acara dan Penyanyi di Pernikahan Ji Ye Eun dan Vata, Undangan Dibagikan](https://www.topstarnews.net/news/articleView.html?idxno=16266534)
 - [Tenasia: Ji Ye Eun Menjelang Hari Pernikahan](https://www.tenasia.co.kr/article/2026112966734)
+- [SPOTV News: Ji Ye Eun dan Vata Menikah, Yoo Jae-suk Pembawa Acara dan Kim Jong-kook Menyanyikan "사랑스러워"](https://www.spotvnews.co.kr/news/articleView.html?idxno=1024965)
+- [Star News: Ji Ye Eun dan Vata Resmi Menikah](https://www.starnewskorea.com/star/2026/12/12/2026121221295189084)
+- [Money Today: Ji Ye Eun dan Vata Menikah, Yoo Jae-suk Pembawa Acara dan Kim Jong-kook Bernyanyi](https://www.mt.co.kr/en/entertainment/2026/12/12/2026121219380092170)
+- [Ilgan Sports: Jo Hye-ryun Bernyanyi di Bagian Kedua Pernikahan Ji Ye Eun dan Vata](https://isplus.com/article/view/isp202612130020)
