@@ -20,6 +20,7 @@ This article takes no side in the family's dispute. We put it together from the 
 - **February 2023.** The eldest child sued the notary and Hisako at the Surabaya District Court (case 204/Pdt.G/2023/PN Sby).
 - **29 November 2023.** The district court annulled the certificate and named the three children as heirs, a third each. The ruling was upheld on appeal in February 2024 and in cassation on 28 November 2024.
 - **7 September 2026.** Hisako and three other petitioners filed a judicial review of Article 140 of the Civil Code (KUHPerdata) at the Constitutional Court (case 334/PUU-XXIV/2026). The preliminary hearing was on 15 September and the hearing on the revised petition on 28 September.
+- **Thursday, 15 October 2026.** The Constitutional Court declared the petition inadmissible, finding that the petitioners lacked legal standing. It did not examine the substance.
 
 Several outlets reported the estate as worth hundreds of billions of rupiah. That figure comes from the petitioners' lawyers, based on tax data, not from any court's valuation, and it has not been verified.
 
@@ -41,7 +42,7 @@ Besides Hisako there are three other petitioners. One is a university student wh
 
 The panel, chaired by Constitutional Justice Enny Nurbaningsih, raised several points. Justice Enny noted that under the Court's earlier decisions only Indonesian citizens have standing to challenge a law, and that judicial review does not settle a concrete case. Justice Arsul Sani questioned whether Article 140 of the Civil Code still applies now that the Marriage Law exists.
 
-As of early October 2026 the case has passed the hearing on the revised petition and is waiting for the judges' deliberation meeting. There is no ruling yet.
+On Thursday, 15 October 2026, the Court read its decision: the petition was inadmissible. In the Court's view none of the four petitioners had legal standing, so the central question, whether a separation of property removes a spouse's inheritance rights, was left unanswered. Justice M. Guntur Hamzah dissented. In his view the Indonesian married couple among the petitioners should have been given standing so the Court could answer the substance, although he also thought the petition would most likely have been rejected in the end.
 
 ## Lessons before you sign a prenup
 
@@ -61,7 +62,7 @@ As of early October 2026 the case has passed the hearing on the revised petition
 
 ## What is still uncertain
 
-The Constitutional Court has not ruled, and it may not reach the substance at all because of the standing issue. Until it does, Indonesian courts have answered the same question in two different directions. That is the strongest reason to make your own agreement as explicit as possible. We will update this article once the decision is read.
+Because the Constitutional Court did not examine the substance, Article 140 of the Civil Code stands with no new interpretation, and Indonesian courts have answered the same question in two different directions. That is the strongest reason to make your own agreement as explicit as possible, including stating in writing whether the separation of property is meant to cover inheritance rights or not.
 
 This article is general information, not legal advice. If your partner is a foreign national, also read our guide to [prenuptial agreements for mixed marriages](https://7magicwedding.com/artikel/tips-hubungan/perjanjian-pranikah-perkawinan-campuran-wna). 7Magic helps couples in Jakarta put a prenuptial agreement together from consultation to registration, including the inheritance questions before the deed is signed, through our [prenuptial agreement service](https://7magicwedding.com/perjanjian-pranikah). In Bali, the same agreement is made with our partner notary there through our [prenuptial agreement service in Bali](https://7magicwedding.com/perjanjian-pranikah-bali).
 
@@ -76,6 +77,7 @@ Featured photo: a frame from the Constitutional Court's broadcast of the hearing
 - [Constitutional Court: Revised petition, case 334/PUU-XXIV/2026](https://mkri.id/public/filepermohonan/Perbaikan%20Permohonan_4867_9631_334_Redacted.pdf)
 - [Constitutional Court: Hearing transcript, case 334/PUU-XXIV/2026, 15 September 2026](https://s.mkri.id/public/content/persidangan/risalah/14925_Risalah-pdf_PERMOHONAN%20NOMOR%20334.PUU-XXIV.2026%20tgl.%2015%20September%202026.pdf)
 - [Constitutional Court: Hearing transcript, cases 331 and 334/PUU-XXIV/2026, 28 September 2026](https://s.mkri.id/public/content/persidangan/risalah/14989_Risalah-pdf_PERMOHONAN%20NOMOR%20331.334.PUU-XXIV.2026%20tgl.%2028%20September%202026%20by%20Lindy.pdf)
+- [Constitutional Court: Decision No. 334/PUU-XXIV/2026](https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15122_1792049408.pdf)
 - [CNN Indonesia: Japanese national challenges the Civil Code over her late husband's estate](https://www.cnnindonesia.com/nasional/20260929104614-12-1409381/wn-jepang-gugat-kuhperdata-ke-mk-terkait-harta-almarhum-suami-rp231-m)
 - [IDN Times: Japanese national files judicial review at the Constitutional Court](https://www.idntimes.com/news/indonesia/wn-jepang-uji-materi-ke-mk-ungkap-harta-ratusan-miliar-belum-lapor-pajak-00-jkxzp-9yb9lr)
 - [Universitas Indonesia Notary Journal: a note on the Surabaya District Court ruling](https://scholarhub.ui.ac.id/notary/vol6/iss4/5/)

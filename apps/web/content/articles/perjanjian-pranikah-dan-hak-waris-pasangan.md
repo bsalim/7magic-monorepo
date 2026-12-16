@@ -24,6 +24,7 @@ Artikel ini tidak menilai sengketa keluarga mereka. Kami menyusunnya dari berkas
 - **Februari 2023.** Anak sulung menggugat notaris dan Hisako di Pengadilan Negeri Surabaya (perkara 204/Pdt.G/2023/PN Sby).
 - **29 November 2023.** Pengadilan negeri membatalkan keterangan hak waris itu dan menetapkan ketiga anak sebagai ahli waris, masing-masing sepertiga. Putusan ini dikuatkan di tingkat banding pada Februari 2024 dan di tingkat kasasi pada 28 November 2024.
 - **7 September 2026.** Hisako, bersama tiga pemohon lain, mendaftarkan uji materi Pasal 140 KUHPerdata ke Mahkamah Konstitusi (perkara 334/PUU-XXIV/2026). Sidang pendahuluan digelar 15 September dan sidang perbaikan 28 September.
+- **Kamis, 15 Oktober 2026.** Mahkamah Konstitusi menyatakan permohonan tidak dapat diterima, karena para pemohon dinilai tidak memiliki kedudukan hukum. Pokok perkaranya tidak diperiksa.
 
 Sejumlah media memberitakan nilai harta peninggalan hingga ratusan miliar rupiah. Angka itu berasal dari kuasa hukum pemohon berdasarkan data perpajakan, bukan dari penilaian pengadilan, dan belum terverifikasi.
 
@@ -45,7 +46,7 @@ Selain Hisako, ada tiga pemohon lain. Salah satunya mahasiswi yang mungkin kelak
 
 Majelis panel yang dipimpin Hakim Konstitusi Enny Nurbaningsih memberi sejumlah catatan. Hakim Enny mengingatkan bahwa menurut putusan-putusan Mahkamah sebelumnya, hanya warga negara Indonesia yang punya kedudukan hukum untuk menguji undang-undang, dan bahwa uji materi tidak menyelesaikan kasus konkret. Hakim Arsul Sani mempertanyakan apakah Pasal 140 KUHPerdata masih berlaku setelah ada UU Perkawinan.
 
-Per awal Oktober 2026, perkara ini sudah melewati sidang perbaikan dan menunggu keputusan rapat permusyawaratan hakim. Belum ada putusan.
+Pada Kamis, 15 Oktober 2026, Mahkamah membacakan putusannya: permohonan tidak dapat diterima. Menurut Mahkamah, keempat pemohon tidak memiliki kedudukan hukum, sehingga pertanyaan utamanya, apakah pisah harta menghapus hak waris pasangan, tidak dijawab. Hakim Konstitusi M. Guntur Hamzah menyatakan pendapat berbeda. Menurutnya, pasangan suami istri WNI di antara para pemohon seharusnya diberi kedudukan hukum supaya Mahkamah menjawab pokok permohonan, walaupun ia juga menilai hasilnya besar kemungkinan tetap ditolak.
 
 ## Pelajaran sebelum Anda menandatangani perjanjian pranikah
 
@@ -65,7 +66,7 @@ Per awal Oktober 2026, perkara ini sudah melewati sidang perbaikan dan menunggu 
 
 ## Yang masih belum pasti
 
-Putusan Mahkamah Konstitusi belum keluar, dan Mahkamah bisa saja tidak memeriksa pokok perkaranya karena persoalan kedudukan hukum. Sampai ada putusan, pengadilan di Indonesia pernah memutus dua arah yang berbeda untuk pertanyaan yang sama. Itulah alasan paling kuat untuk membuat isi perjanjian Anda setegas mungkin. Kami akan memperbarui artikel ini setelah putusan dibacakan.
+Karena Mahkamah Konstitusi tidak memeriksa pokok perkaranya, Pasal 140 KUHPerdata tetap berlaku tanpa tafsir baru, dan pengadilan di Indonesia pernah memutus dua arah yang berbeda untuk pertanyaan yang sama. Itulah alasan paling kuat untuk membuat isi perjanjian Anda setegas mungkin, termasuk menyebut secara tertulis apakah pisah harta juga dimaksudkan untuk hak waris atau tidak.
 
 Artikel ini informasi umum, bukan nasihat hukum. Kalau pasangan Anda warga negara asing, baca juga panduan kami tentang [perjanjian pranikah untuk perkawinan campuran](https://7magicwedding.com/artikel/tips-hubungan/perjanjian-pranikah-perkawinan-campuran-wna). 7Magic membantu pasangan di Jakarta menyusun perjanjian pranikah dari konsultasi sampai pencatatan, termasuk membahas pertanyaan soal warisan sebelum akta ditandatangani, lewat [layanan perjanjian pranikah](https://7magicwedding.com/perjanjian-pranikah) kami. Di Bali, perjanjian yang sama dibuat bersama notaris mitra kami di sana lewat [layanan perjanjian pranikah di Bali](https://7magicwedding.com/perjanjian-pranikah-bali).
 
@@ -80,6 +81,7 @@ Foto utama: tangkapan layar siaran sidang perbaikan di Mahkamah Konstitusi, 28 S
 - [Mahkamah Konstitusi: Perbaikan Permohonan Perkara 334/PUU-XXIV/2026](https://mkri.id/public/filepermohonan/Perbaikan%20Permohonan_4867_9631_334_Redacted.pdf)
 - [Mahkamah Konstitusi: Risalah Sidang Perkara 334/PUU-XXIV/2026, 15 September 2026](https://s.mkri.id/public/content/persidangan/risalah/14925_Risalah-pdf_PERMOHONAN%20NOMOR%20334.PUU-XXIV.2026%20tgl.%2015%20September%202026.pdf)
 - [Mahkamah Konstitusi: Risalah Sidang Perkara 331 dan 334/PUU-XXIV/2026, 28 September 2026](https://s.mkri.id/public/content/persidangan/risalah/14989_Risalah-pdf_PERMOHONAN%20NOMOR%20331.334.PUU-XXIV.2026%20tgl.%2028%20September%202026%20by%20Lindy.pdf)
+- [Mahkamah Konstitusi: Putusan Nomor 334/PUU-XXIV/2026](https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15122_1792049408.pdf)
 - [CNN Indonesia: WN Jepang Gugat KUHPerdata ke MK Terkait Harta Almarhum Suami](https://www.cnnindonesia.com/nasional/20260929104614-12-1409381/wn-jepang-gugat-kuhperdata-ke-mk-terkait-harta-almarhum-suami-rp231-m)
 - [IDN Times: WN Jepang Uji Materi ke MK](https://www.idntimes.com/news/indonesia/wn-jepang-uji-materi-ke-mk-ungkap-harta-ratusan-miliar-belum-lapor-pajak-00-jkxzp-9yb9lr)
 - [Notary Journal Universitas Indonesia: catatan atas putusan PN Surabaya](https://scholarhub.ui.ac.id/notary/vol6/iss4/5/)
