@@ -141,3 +141,33 @@ Urutan sesuai yang dikembalikan Google; bukan peringkat volume. Angka dalam kuru
 - `apostille indonesia` (10) · `apostille bali` (10) · `sworn translator bali` (10)
 - `divorce in indonesia` (10): for foreigners · `same sex marriage bali` (10) · `indonesian inheritance law` (10, sebagian besar pajak)
 - **Kosong:** `foreigner married to indonesian property`, `register bali marriage`, `getting married in bali divorced`, `can a foreigner inherit property`, `children of mixed marriage indonesia`.
+
+---
+
+## 9. Pembaruan 16 Desember 2026
+
+**Status rencana §4.** Terbit 25 Nov: #1 (`perjanjian-kawin-setelah-menikah`), #2 (`menikah-di-luar-negeri-tinggal-di-bali-...`), #5 (`harta-bersama-dan-harta-bawaan`), #6 (`rumah-atas-nama-istri-atau-suami-milik-siapa`). Sisa: #3, #4, #7, #8, #9, #10, #11, #12, #13, #14.
+
+**Status §3.** A (FAQ pascanikah, `perjanjian-pranikah/content.ts:225` dan `:501`) **masih menunggu notaris**. D **selesai**: putusan dibaca dan artikel hak waris diperbarui 16 Des (lihat di bawah).
+
+### Yang berubah atau baru ditemukan
+
+| Topik | Temuan | Sumber | Dampak |
+|---|---|---|---|
+| **Putusan MK 334/PUU-XXIV/2026** | Diucapkan Kamis 15 Okt 2026: "Menyatakan permohonan para Pemohon tidak dapat diterima", karena tidak ada kedudukan hukum; pokok perkara tidak diperiksa. Pendapat berbeda Hakim M. Guntur Hamzah: Pemohon III dan IV (pasutri WNI) seharusnya punya *legal standing*, walau hasilnya "besar kemungkinan ... ditolak"; ia menyebut soalnya implementasi norma (bandingkan 804 PK/Pdt/2009) dan *legitime portie*. | [Putusan, PDF](https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15122_1792049408.pdf) | Artikel `perjanjian-pranikah-dan-hak-waris-pasangan` diperbarui dan dirilis 16 Des. |
+| **Pencatatan perjanjian kawin di Dukcapil** | Siaran Dukcapil 23 Agu 2026: untuk non-Muslim; Muslim lewat KUA Kecamatan. Tanpa pencatatan, perjanjian "hanya berlaku bagi pasangan suami-istri saja". Syarat: F-2.01B, salinan akta notaris, kutipan akta perkawinan asli, KK dan KTP-el, paspor + KITAS/KITAP untuk WNA, surat pelaporan perkawinan luar negeri bila menikah di luar negeri. Kode CP.018 (sebelum/saat menikah) dan CP.019 (selama perkawinan). **Gratis.** | [Dukcapil](https://dukcapil.kemendagri.go.id/phln/read/lindungi-hak-keuangan-keluarga-dukcapil-imbau-pasangan-catatkan-akta-pisah-harta) | Sumber primer untuk #1 (sudah terbit) dan halaman prenup; kutip di pembaruan berikutnya. |
+| **Dasar hukum pencatatan** | Blog firma hukum menyebut PMA 30/2024 (Pasal 40, pencatatan oleh Kepala KUA/PPN LN pada akta dan buku nikah) dan Permendagri 6/2026 yang mengubah Permendagri 109/2019. | [masterlegalsolution](https://masterlegalsolution.com/2026/09/09/cara-mencatatkan-perjanjian-kawin/) (sekunder) | ⚠ Cek teks PMA 30/2024 dan Permendagri 6/2026 di JDIH sebelum dikutip. Artikel #1 kini hanya mengutip SE 2017; perbarui bila terkonfirmasi. |
+| **KK dan KTP-el setelah akad** | Siaran Dukcapil 4 Nov 2026 (Dirjen Teguh Setyabudi): KK cukup melampirkan buku nikah/kutipan akta perkawinan (Perpres 96/2018 Pasal 11(1)); KTP-el tanpa perekaman ulang; layanan gratis; Dukcapil mendorong layanan terpadu dengan KUA sehingga buku nikah, KK dan KTP-el baru bisa diterima di lokasi (cakupan tidak disebut). Tidak ada tenggat hari. | [Dukcapil](https://dukcapil.kemendagri.go.id/blog/read/tren-nikah-sederhana-gen-z-selesai-akad-di-kua-segera-perbarui-kk-dan-ktp-el) | #14 kini punya sumber primer; angkat prioritasnya. Gap pesaing Des (#10 "paperwork after the wedding") topiknya sama. |
+| **Perda Bali 4/2026** | Ada di JDIH Bali, tanggal 24 Feb 2026, status "Berlaku"; teks belum terbaca (halaman hanya tombol unduh). | [JDIH Bali](https://jdih.baliprov.go.id/dokumen-hukum/b0de5129-0933-454f-91b7-8de70934b5d7) | #10 tetap ditahan sampai PDF diunduh dan dibaca; pasal larangan nominee (dikutip pihak ketiga sebagai Pasal 14) belum terverifikasi. |
+| **RUU Kewarganegaraan** | Masuk prioritas 2026, tahap harmonisasi; usulan batas memilih bagi anak kawin campur diperpanjang sampai 26 tahun. Belum jadi hukum; tidak ada berita Desember. | [Kemenkum](https://kemenkum.go.id/english-language-news/ruu-kewarganegaraan-beri-solusi-bagi-persoalan-anak-hasil-kawin-campur-hingga-diaspora-2), [The Star, Agu 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/02/mixed-marriage-families-urge-priority-in-indonesia039s-dual-citizenship-plan) | #11 harus menulis aturan berlaku (UU 12/2006) dan menyebut RUU sebagai rancangan, dengan baris "terakhir dicek". |
+| **KUA untuk semua agama** | Masih wacana (2024); belum ada regulasi; non-Muslim tetap di Dukcapil. | [Hukumonline](https://www.hukumonline.com/klinik/a/kua-hanya-mencatat-perkawinan-agama-islam-ini-dasar-hukumnya-lt65de0e526ec29/) | Bukan artikel. Satu kalimat di #14 atau artikel syarat dokumen. |
+| **E31A** | Tidak ada perubahan resmi yang ditemukan; agen masih mengutip Rp6 jt / Rp8,5 jt. | agen visa (sekunder) | #12 tetap bergantung pada mitra visa (Q4). |
+
+### Urutan yang disarankan sekarang
+
+1. **#14 Setelah akad atau pemberkatan** (KK, KTP-el, buku nikah vs akta, NPWP, mencatatkan perjanjian kawin). Permintaan tinggi, risiko hukum rendah, sumber primer Dukcapil sudah ada. Tidak butuh peninjau.
+2. **Refresh `syarat-dokumen-nikah-2026-...` menjadi 2027** pada awal Januari (riset tren Des).
+3. **#9 Pisah harta dan pajak**, terbit akhir Januari sampai Februari, menjelang batas SPT 31 Maret. Butuh konsultan pajak (Q6).
+4. **#7 Apostille buku nikah dan akta**, ID + EN. Tanpa angka biaya sampai dicek ke AHU.
+5. **#3 Waris adat Bali**: paling khas dan pesaingnya paling sedikit, tapi butuh ahli adat atau notaris Bali sebagai peninjau.
+6. **#4 Properti untuk pasangan campuran (EN)**, setelah Q3 (apakah notaris mitra juga PPAT).
