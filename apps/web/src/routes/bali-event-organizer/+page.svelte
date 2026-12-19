@@ -2,8 +2,10 @@
   import CalendarIcon from '@lucide/svelte/icons/calendar-days';
   import CheckIcon from '@lucide/svelte/icons/check';
   import MessageCircleIcon from '@lucide/svelte/icons/message-circle';
+  import { trackEvent } from '$lib/analytics';
   import PublicFooter from '$lib/components/PublicFooter.svelte';
   import PublicHeader from '$lib/components/PublicHeader.svelte';
+  import QuickLeadForm from '$lib/components/QuickLeadForm.svelte';
   import SocialMeta from '$lib/components/SocialMeta.svelte';
   import { Button, buttonVariants } from '$lib/components/ui/button';
   import Turnstile from '$lib/components/Turnstile.svelte';
@@ -234,6 +236,7 @@
       }
 
       submitted = true;
+      trackEvent('generate_lead', { source_path: '/bali-event-organizer', form: 'full' });
       form.reset();
     } catch {
       errorMessage = m.beo_form_error();
@@ -292,7 +295,9 @@
          the text itself, rather than from darkening the whole photo. -->
     <div class="absolute inset-0 bg-gradient-to-r from-black/55 via-black/15 to-transparent"></div>
 
-    <div class="relative z-10 mx-auto w-full max-w-7xl px-5 py-20 lg:px-8">
+    <div
+      class="relative z-10 mx-auto grid w-full max-w-7xl gap-10 px-5 py-14 lg:grid-cols-[1fr_400px] lg:items-center lg:px-8 lg:py-20"
+    >
       <div class="max-w-3xl text-white [text-shadow:0_1px_18px_rgba(0,0,0,0.55)]">
         <p class="text-sm font-semibold uppercase tracking-widest text-brand-dark-accent">
           {m.beo_hero_eyebrow()}
@@ -304,26 +309,55 @@
           {m.beo_hero_body()}
         </p>
 
-        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
-          <a href="#proposal" class={cn(buttonVariants({ variant: 'gold', size: 'lg' }), 'px-7')}>
-            {m.beo_hero_cta_proposal()}
-          </a>
-          <a
-            href={waHref}
-            class={cn(
-              buttonVariants({ size: 'lg' }),
-              'border border-white/30 bg-white/10 px-7 text-white backdrop-blur hover:bg-white hover:text-brand-ink'
-            )}
-          >
-            <MessageCircleIcon size={18} />
-            {m.beo_hero_cta_wa()}
-          </a>
-        </div>
-
         <p class="mt-5 text-sm text-white/90">
           {m.beo_hero_note()}
         </p>
       </div>
+
+      <QuickLeadForm
+        sourcePath="/bali-event-organizer"
+        whatsappHref={waHref}
+        copy={{
+          title: m.beo_hero_cta_proposal(),
+          name: m.beo_form_name(),
+          phone: m.beo_form_whatsapp(),
+          phonePlaceholder: m.beo_form_phone_ph(),
+          submit: m.beo_form_submit(),
+          sending: m.beo_form_sending(),
+          error: m.beo_form_error(),
+          doneTitle: m.beo_form_success_title(),
+          doneBody: m.beo_form_success_body(),
+          whatsapp: m.beo_hero_cta_wa()
+        }}
+        message={(field) =>
+          [`Event type: ${field('event_type') || '—'}`, `Headcount: ${field('pax') || '—'}`].join('\n')}
+      >
+        {#snippet fields(uid, fieldClass)}
+          <div class="grid gap-3 sm:grid-cols-2">
+            <div class="grid gap-1.5">
+              <label for="{uid}-type" class="text-[13px] font-medium">{m.beo_form_event_type()}</label>
+              <select id="{uid}-type" name="event_type" required class={fieldClass}>
+                <option value="">{m.beo_form_choose_one()}</option>
+                {#each eventTypes as type}
+                  <option value={type}>{type}</option>
+                {/each}
+              </select>
+            </div>
+            <div class="grid gap-1.5">
+              <label for="{uid}-pax" class="text-[13px] font-medium">{m.beo_form_pax()}</label>
+              <input
+                id="{uid}-pax"
+                name="pax"
+                type="number"
+                min="1"
+                required
+                placeholder={m.beo_form_pax_ph()}
+                class={fieldClass}
+              />
+            </div>
+          </div>
+        {/snippet}
+      </QuickLeadForm>
     </div>
   </section>
 

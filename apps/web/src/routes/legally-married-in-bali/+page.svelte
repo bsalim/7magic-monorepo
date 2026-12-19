@@ -3,6 +3,7 @@
   import BaliEnquiry from '$lib/components/bali/BaliEnquiry.svelte';
   import PublicFooter from '$lib/components/PublicFooter.svelte';
   import PublicHeader from '$lib/components/PublicHeader.svelte';
+  import QuickLeadForm from '$lib/components/QuickLeadForm.svelte';
   import SocialMeta from '$lib/components/SocialMeta.svelte';
   import { buttonVariants } from '$lib/components/ui/button';
   import { englishPath, siteHref } from '$lib/seo/english-only';
@@ -338,6 +339,51 @@
             <p class="text-[17px] text-white/85">{stat.text}</p>
           </div>
         {/each}
+      </div>
+    </section>
+
+    <!-- Short enquiry -->
+    <section class="bg-secondary">
+      <div class="mx-auto grid max-w-[1200px] gap-8 px-5 py-14 md:px-7 lg:grid-cols-[1fr_420px] lg:items-center">
+        <div class="flex flex-col gap-4">
+          <h2 class={cn(SERIF, 'text-[38px] leading-none font-semibold text-balance md:text-[52px]')}>
+            Rather not do the paperwork yourself?
+          </h2>
+          <p class="max-w-[52ch] text-foreground/75">
+            Our Bali team books the CNI appointment, prepares the documents and handles the civil
+            registration. Leave your number and a planner will reply within one working day.
+          </p>
+        </div>
+        <QuickLeadForm
+          sourcePath={PATH}
+          whatsappHref={whatsappHref(waText)}
+          copy={{
+            title: 'Get help with the paperwork',
+            name: 'Your name',
+            phone: 'WhatsApp number',
+            phonePlaceholder: 'Include your country code, e.g. +61',
+            submit: 'Send enquiry',
+            sending: 'Sending…',
+            error: 'That did not send. Try again, or message us on WhatsApp instead.',
+            doneTitle: 'Thank you, that reached us',
+            doneBody: 'A planner will reply within one working day.',
+            whatsapp: 'Chat on WhatsApp'
+          }}
+          message={(field) =>
+            ['Page: legal guide (legally married in Bali)', `Option: ${field('option') || 'Not sure yet'}`].join('\n')}
+        >
+          {#snippet fields(uid, fieldClass)}
+            <div class="grid gap-1.5">
+              <label for="{uid}-option" class="text-[13px] font-medium">Which are you leaning towards?</label>
+              <select id="{uid}-option" name="option" class={fieldClass}>
+                <option value="">Not sure yet</option>
+                {#each options as option (option.n)}
+                  <option value={option.heading}>{option.heading}</option>
+                {/each}
+              </select>
+            </div>
+          {/snippet}
+        </QuickLeadForm>
       </div>
     </section>
 

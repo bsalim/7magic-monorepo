@@ -2,8 +2,10 @@
   import CheckIcon from '@lucide/svelte/icons/check';
   import XIcon from '@lucide/svelte/icons/x';
   import MessageCircleIcon from '@lucide/svelte/icons/message-circle';
+  import { trackEvent } from '$lib/analytics';
   import PublicFooter from '$lib/components/PublicFooter.svelte';
   import PublicHeader from '$lib/components/PublicHeader.svelte';
+  import QuickLeadForm from '$lib/components/QuickLeadForm.svelte';
   import SocialMeta from '$lib/components/SocialMeta.svelte';
   import { Button, buttonVariants } from '$lib/components/ui/button';
   import Turnstile from '$lib/components/Turnstile.svelte';
@@ -139,6 +141,7 @@
       }
 
       submitted = true;
+      trackEvent('generate_lead', { source_path: path, form: 'full' });
       form.reset();
     } catch {
       errorMessage = copy.form.sendError;
@@ -176,7 +179,9 @@
     />
     <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/35 to-transparent"></div>
 
-    <div class="relative z-10 mx-auto w-full max-w-7xl px-5 py-20 lg:px-8">
+    <div
+      class="relative z-10 mx-auto grid w-full max-w-7xl gap-10 px-5 py-14 lg:grid-cols-[1fr_400px] lg:items-center lg:px-8 lg:py-20"
+    >
       <div class="max-w-3xl text-white [text-shadow:0_1px_18px_rgba(0,0,0,0.55)]">
         <p class="text-sm font-semibold uppercase tracking-widest text-brand-dark-accent">
           {copy.hero.eyebrow}
@@ -186,24 +191,43 @@
         </h1>
         <p class="mt-5 max-w-2xl text-lg leading-8 text-white/90">{copy.hero.lead}</p>
 
-        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
-          <a href="#konsultasi" class={cn(buttonVariants({ variant: 'gold', size: 'lg' }), 'px-7')}>
-            {copy.hero.ctaConsult}
-          </a>
-          <a
-            href={waHref}
-            class={cn(
-              buttonVariants({ size: 'lg' }),
-              'border border-white/30 bg-white/10 px-7 text-white backdrop-blur hover:bg-white hover:text-brand-ink'
-            )}
-          >
-            <MessageCircleIcon size={18} />
-            {copy.hero.ctaWhatsapp}
-          </a>
-        </div>
-
         <p class="mt-5 text-sm text-white/90">{copy.hero.note}</p>
       </div>
+
+      <QuickLeadForm
+        sourcePath={path}
+        whatsappHref={waHref}
+        copy={{
+          title: copy.hero.ctaConsult,
+          name: copy.form.nameLabel,
+          phone: copy.form.phoneLabel,
+          phonePlaceholder: copy.form.phonePlaceholder,
+          submit: copy.form.submit,
+          sending: copy.form.sending,
+          error: copy.form.sendError,
+          doneTitle: copy.form.doneTitle,
+          doneBody: copy.form.doneCopy,
+          whatsapp: copy.hero.ctaWhatsapp
+        }}
+        message={(field) =>
+          [
+            copy.lead.heading,
+            `${copy.lead.language}: ${locale === 'en' ? 'English' : 'Bahasa Indonesia'}`,
+            `${copy.lead.status}: ${field('status') || copy.lead.none}`
+          ].join('\n')}
+      >
+        {#snippet fields(uid, fieldClass)}
+          <div class="grid gap-1.5">
+            <label for="{uid}-status" class="text-[13px] font-medium">{copy.form.statusLabel}</label>
+            <select id="{uid}-status" name="status" required class={fieldClass}>
+              <option value="">{copy.form.statusPlaceholder}</option>
+              {#each copy.form.statusOptions as option}
+                <option value={option}>{option}</option>
+              {/each}
+            </select>
+          </div>
+        {/snippet}
+      </QuickLeadForm>
     </div>
   </section>
 

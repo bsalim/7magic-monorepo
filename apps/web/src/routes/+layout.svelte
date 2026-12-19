@@ -1,7 +1,8 @@
 <script lang="ts">
   import '../app.css';
   import { page } from '$app/state';
-  import { localizeHref } from '$lib/paraglide/runtime';
+  import { trackWhatsappClick } from '$lib/analytics';
+  import { deLocalizeUrl, localizeHref } from '$lib/paraglide/runtime';
   import { canonicalUrl } from '$lib/seo/schema';
   import GoogleAnalytics from '$lib/components/GoogleAnalytics.svelte';
   import WhatsappFloatingButton from '$lib/components/WhatsappFloatingButton.svelte';
@@ -47,6 +48,9 @@
     <link rel="alternate" hreflang={link.locale} href={link.href} />
   {/each}
 </svelte:head>
+
+<!-- The unlocalized path, so both languages of a page report as one. -->
+<svelte:document onclick={(event) => trackWhatsappClick(event, deLocalizeUrl(page.url).pathname)} />
 
 <GoogleAnalytics />
 
